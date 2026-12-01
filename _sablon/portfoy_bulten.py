@@ -1,4 +1,6 @@
 """Haftalık Portföy Bülteni — satılık ve kiralık için ayrı carousel (4:5).
+KIRMIZI (#E0262B, kullanıcı isteği 1 Aralık 2026): önemli/dikkat çekmesi gereken kısımlarda kullanılır —
+FİYAT DÜŞTÜ etiketi, kapaktaki portföy sayısı rozeti, KİRACILI etiketi, kira getirisi kutusu.
 GÜVENLİ ALAN: Instagram tam ekran akışta yanlardan ~90 px kırpıyor; tüm yazı/logo/kartlar
 soldan-sağdan en az 110 px içeride kalmalı (kullanıcı isteği, 23 Kasım 2026).
 Kullanım: python3 portfoy_bulten.py <çıktı_klasörü>
@@ -52,12 +54,12 @@ CSS = """
 .loc svg{width:32px;height:32px;stroke:var(--y)}
 .chips{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
 .chip{border:2px solid #444;border-radius:10px;padding:8px 16px;font-weight:700;font-size:26px}
-.chip.kc{background:var(--y);color:#000;border-color:var(--y)}
+.chip.kc{background:#E0262B;color:#fff;border-color:#E0262B}
 .chip i{font-style:normal;color:var(--y)}
 .bot{position:absolute;left:110px;right:110px;bottom:30px;display:flex;align-items:flex-end;justify-content:space-between}
 .no{font-weight:500;font-size:22px;color:#999;letter-spacing:.04em;margin-top:8px}
-.yld{position:absolute;right:110px;top:118px;z-index:6;background:#000;color:#fff;border:3px solid var(--y);border-radius:14px;padding:18px 24px;width:400px}
-.yld .h{font-weight:900;font-size:24px;letter-spacing:.14em;color:var(--y)}
+.yld{position:absolute;right:110px;top:118px;z-index:6;background:#000;color:#fff;border:3px solid #E0262B;border-radius:14px;padding:18px 24px;width:400px}
+.yld .h{font-weight:900;font-size:24px;letter-spacing:.14em;color:#FF4A4F}
 .yld .r{font-weight:800;font-size:30px;margin-top:6px;line-height:1.15}
 .yld .r{font-size:38px}
 .yld .st{display:flex;gap:18px;margin-top:12px;border-top:1px solid #444;padding-top:12px}
@@ -169,7 +171,7 @@ def kapak(lst, durum):
     alt = min(konut)
     alt_txt = (f"{tl(alt)} ₺ / ay" if kir else
                f"{alt/1e6:.2f}".rstrip("0").rstrip(".").replace(".", ",") + " milyon ₺")
-    stk_bg = "#000;color:#F3BD48" if kir else "#F3BD48;color:#000"
+    stk_bg = "#E0262B;color:#fff"  # kırmızı: dikkat çekici sayı rozeti
     bar = "background:#000;color:#fff" if kir else "background:#F3BD48;color:#000"
     sw = "background:#F3BD48;color:#000" if kir else "background:#000;color:#F3BD48"
     lg = "yatay_sari-zemin" if kir else "yatay_siyah-zemin"
