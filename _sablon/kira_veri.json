@@ -1,9 +1,9 @@
 {
   "_aciklama": "Her ay TÜİK açıklamasından sonra 'oranlar' listesinin SONUNA yeni ayı ekle ve 'son_aciklama' alanını güncelle. 'ay' = kira artışının uygulanacağı ay (ör. Kasım verisi = Ekim enflasyonuyla açıklanan oran).",
   "son_aciklama": {
-    "tarih": "3 Kasım 2026",
-    "tufe_aylik": 2.58,
-    "tufe_yillik": 29.77
+    "tarih": "3 Aralık 2026",
+    "tufe_aylik": 1.11,
+    "tufe_yillik": 30.08
   },
   "oranlar": [
     {"ay": "Kasım", "yil": 2025, "oran": 37.15},
@@ -18,6 +18,7 @@
     {"ay": "Ağustos", "yil": 2026, "oran": 31.90},
     {"ay": "Eylül", "yil": 2026, "oran": 31.79},
     {"ay": "Ekim", "yil": 2026, "oran": 31.49},
-    {"ay": "Kasım", "yil": 2026, "oran": 31.23}
+    {"ay": "Kasım", "yil": 2026, "oran": 31.23},
+    {"ay": "Aralık", "yil": 2026, "oran": 31.13}
   ]
 }
