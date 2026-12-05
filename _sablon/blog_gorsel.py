@@ -30,9 +30,9 @@ def P(w, h, cls, inner): return page(w, h, cls, inner, EX)
 
 def chips(fs=1):
     gop = S["gop"]; ist = K["istanbul"]
-    items = [(thou(gop["satis"]), f"GOP KONUT SATIŞI · {up(S['donem']['ay'])[:3]}"),
-             (pct(ist["yillik"], 1, True), "İSTANBUL KONUT FİYATI · YILLIK"),
-             (thou(G["kiralik_ort"]) + " TL", "GOP ORT. KİRA İLANI")]
+    items = [(thou(gop["satis"]), f"GAZİOSMANPAŞA SATIŞ · {up(S['donem']['ay'])}"),
+             (pct(ist["yillik"], 1, True), "İSTANBUL FİYAT · 1 YILDA"),
+             (thou(G["kiralik_ort"]) + " TL", "ORT. KİRA İLANI")]
     return "".join(f'<div class="chip" style="transform:scale({fs});transform-origin:left top"><b>{v}</b><span>{k}</span></div>' for v, k in items)
 
 def author(scale=1):
@@ -153,7 +153,7 @@ T[f"{SLUG}_10_ig-carousel-4x5_3-fiyat"] = P(1080, 1350, "k", f"""
 {ighead('yatay_siyah-zemin', 10)}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">KONUT FİYATLARI · TCMB</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">İstanbul'da fiyatlar<br>yıllık <span style="color:var(--y)">{pct(K['istanbul']['yillik'])}</span> arttı</h1>
+  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">İstanbul'da fiyatlar<br>1 yılda <span style="color:var(--y)">{pct(K['istanbul']['yillik'])}</span> arttı</h1>
   <p style="font-size:26px;opacity:.7;margin-top:16px">Konut fiyatları · geçen yılın aynı ayına göre % artış</p>
 </div>
 <div style="margin-top:auto;padding:0 34px 80px">{lines([ab(x["ay"]) for x in H], [("İstanbul", [x["ist"] for x in H], Y), ("Türkiye", [x["tr"] for x in H], "#fff")], 1012, 600, fs=26)}</div>""")
