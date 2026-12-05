@@ -20,6 +20,7 @@ if tema == "koyu":
 else:
     C = dict(zemin="#F2EEE6", metin="#0E0D0C", ikincil="#5A544A", altin="#7A5A0F", cizgi="rgba(14,13,12,.16)")
 BLOK = "#E2B547"
+LOGO = (KIT / "logo" / ("alperisler-logo-koyu-zemin.svg" if tema == "koyu" else "alperisler-logo-acik-zemin.svg")).as_uri()
 
 def f(p): return (FS / p).as_uri()
 FONTS = "".join(
@@ -54,13 +55,18 @@ h1 em{{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;co
 .no{{flex:none;width:52px;font-weight:500;font-size:26px;color:{C['altin']};letter-spacing:.04em}}
 .btn{{display:inline-flex;align-items:center;gap:16px;border-radius:999px;background:{BLOK};color:#0E0D0C;font-weight:600;font-size:34px;letter-spacing:-.01em;padding:24px 40px}}
 </style></head><body><div class="c">
-<div style="position:absolute;left:80px;right:80px;top:210px;display:flex;align-items:center;gap:24px">
+<div style="position:absolute;left:80px;right:80px;top:170px;display:flex;align-items:center;gap:30px">
+  <img src="{LOGO}" style="height:96px;margin-left:-8px">
+  <div style="width:1.5px;height:62px;background:{C['metin']};opacity:.35"></div>
+  <div style="font-weight:500;font-size:50px;letter-spacing:-.02em;margin-top:6px">Blog</div>
+</div>
+<div style="position:absolute;left:80px;right:80px;top:330px;display:flex;align-items:center;gap:24px">
   <div class="kicker"><b>YENİ YAZI</b> &nbsp;·&nbsp; {H.escape(up(D['kategori']))}</div>
   <div style="flex:1;height:1.5px;background:{C['cizgi']}"></div>
 </div>
-<div style="position:absolute;left:80px;right:80px;top:300px">
+<div style="position:absolute;left:80px;right:80px;top:410px">
   <h1>{baslik}</h1>
-  <div class="kicker" style="margin:70px 0 10px">YAZIDA</div>
+  <div class="kicker" style="margin:60px 0 10px">YAZIDA</div>
   <div style="max-width:920px">{rows}</div>
 </div>
 <div style="position:absolute;right:0;bottom:0;width:520px;height:640px;background:{BLOK}"></div>
