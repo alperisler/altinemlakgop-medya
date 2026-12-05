@@ -20,7 +20,7 @@ if tema == "koyu":
 else:
     C = dict(zemin="#F2EEE6", metin="#0E0D0C", ikincil="#5A544A", altin="#7A5A0F", cizgi="rgba(14,13,12,.16)")
 BLOK = "#E2B547"
-LOGO = (KIT / "logo" / ("alperisler-logo-koyu-zemin.svg" if tema == "koyu" else "alperisler-logo-acik-zemin.svg")).as_uri()
+LOGO = (KIT / "logo" / ("alperisler-com-tr-logo-koyu-zemin.svg" if tema == "koyu" else "alperisler-com-tr-logo-acik-zemin.svg")).as_uri()
 
 def f(p): return (FS / p).as_uri()
 FONTS = "".join(
