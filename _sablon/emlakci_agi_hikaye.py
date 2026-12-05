@@ -51,114 +51,80 @@ def photo(h=760, block=(500, 620), t="acik"):
             f'<img src="{PHOTO}" style="position:absolute;right:-30px;bottom:0;height:{h}px">')
 
 T = {}
+def hero(k, h, p, fs=92, extra=""):
+    return f"""<div style="position:absolute;left:80px;right:80px;top:350px">
+  <div class="k"><b>{k}</b></div>
+  <h1 style="font-size:{fs}px;margin-top:40px">{h}</h1>
+  <p class="l" style="margin-top:46px;max-width:840px">{p}</p>{extra}
+</div>"""
 
-# 1 — Kanca: müşteri başka ilçede
-T["01-kanca"] = page(photo() + """
-<div style="position:absolute;left:80px;right:80px;top:340px">
-  <div class="k"><b>EMLAKÇIYA SORU</b></div>
-  <h1 style="font-size:92px;margin-top:40px">Müşteriniz <em>başka</em> bir ilçede ev arıyorsa ne yapıyorsunuz?</h1>
-  <p class="l" style="margin-top:50px;max-width:820px">Geri çevirmeyin. O bölgeyi bilen bir meslektaşa yönlendirin, müşteriniz de işiniz de kaybolmasın.</p>
-</div>""")
+# 1 — Kanca
+T["01-bolgenizde-musterim-var"] = page(photo() + hero("MESLEKTAŞIMA",
+  "Bölgenizde ev arayan bir <em>müşterim</em> var.",
+  "Sizi arayıp tanıştırmamı ister misiniz? Ağa katılın, bölgenizden talep geldiğinde ilk aradığım kişi siz olun."), cta="Ağa katılın")
 
-# 2 — Büyük rakam
-T["02-aktif-emlakci"] = page("""
-<div style="position:absolute;left:80px;right:80px;top:380px">
-  <div class="k"><b>AĞIMIZDA</b> · AKTİF EMLAKÇI</div>
-  <div style="font-weight:500;font-size:300px;letter-spacing:-.06em;line-height:.95;margin-top:40px">1.819</div>
-  <div class="line" style="margin:56px 0"></div>
-  <h1 style="font-size:76px">Türkiye'nin dört bir yanından <em>meslektaş</em>, tek bir ağda.</h1>
-  <p class="l" style="margin-top:40px">Sıradaki siz olun.</p>
-</div>""")
+# 2 — Müşteri + portföy
+cards = "".join(f'<div class="card" style="margin-top:22px"><div class="num" style="font-size:28px;letter-spacing:.14em;font-weight:600">{a}</div>'
+                f'<div style="font-weight:600;font-size:46px;letter-spacing:-.02em;margin-top:12px">{b}</div>'
+                f'<div style="font-weight:400;font-size:31px;line-height:1.35;margin-top:10px;opacity:.75">{c}</div></div>'
+                for a, b, c in [("MÜŞTERİ", "Alıcı ve kiracı", "Sizin bölgenizde ev, arsa ya da işyeri arayanları size yönlendiriyorum."),
+                                ("PORTFÖY", "Satıcı ve ev sahibi", "Sizin bölgenizde mülkünü satmak ya da kiralamak isteyenleri size yönlendiriyorum.")])
+T["02-musteri-ve-portfoy"] = page(f"""<div style="position:absolute;left:80px;right:80px;top:350px">
+  <div class="k"><b>NE YÖNLENDİRİYORUM?</b></div>
+  <h1 style="font-size:88px;margin:40px 0 30px">Size hem müşteri hem <em>portföy</em> gelir.</h1>{cards}</div>""")
 
-# 3 — Kapsama: il / ilçe
-T["03-kapsama"] = page("""
-<div style="position:absolute;left:80px;right:80px;top:360px">
-  <div class="k"><b>KAPSAMA</b></div>
-  <h1 style="font-size:84px;margin-top:40px">Müşteriniz nereye taşınırsa taşınsın, orada <em>tanıdık</em> bir emlakçı var.</h1>
-  <div style="display:flex;gap:28px;margin-top:80px">
-    <div class="card" style="flex:1"><div class="num" style="font-size:150px;letter-spacing:-.05em;line-height:1">57</div><div style="font-weight:500;font-size:36px;margin-top:14px">il</div></div>
-    <div class="card" style="flex:1"><div class="num" style="font-size:150px;letter-spacing:-.05em;line-height:1">160</div><div style="font-weight:500;font-size:36px;margin-top:14px">ilçe</div></div>
-  </div>
-</div>""")
+# 3 — Portföy yönlendirme
+T["03-portfoy"] = page(photo() + hero("PORTFÖY YÖNLENDİRME",
+  "Satmak istediği ev sizin bölgenizde mi? Portföy <em>sizin.</em>",
+  "Müşterimin mülkü benim bölgemin dışındaysa, o bölgeyi en iyi bilen meslektaşa yönlendiriyorum: size."))
 
-# 4 — Nasıl işler: 4 adım
-steps = [("Başvuru", "Ofisinizi, ilçenizi ve mahallelerinizi yazın."),
-         ("Tanışma", "Sizi arayıp bölgenizi ve çalışma şeklinizi konuşalım."),
-         ("Yönlendirme", "Bölgenizde müşteri olunca sizi müşteriyle tanıştırayım."),
-         ("Karşılıklı", "Gaziosmanpaşa ve çevresindeki müşterinizi de bana yönlendirin.")]
-rows = "".join(f'<div style="display:flex;gap:34px;padding:34px 0;border-top:1.5px solid var(--c)"><div class="num" style="font-size:34px;width:60px;flex:none">0{i}</div>'
+# 4 — Gaziosmanpaşa'dan taşınan
+T["04-tasinan-musteri"] = page(hero("MÜŞTERİ YÖNLENDİRME",
+  "Gaziosmanpaşa'dan taşınan müşteri, sizin bölgenizde <em>sizi</em> bulsun.",
+  "Müşterim başka bir ilçeye ya da şehre taşınacaksa onu geri çevirmiyorum; o bölgedeki meslektaşımla tanıştırıyorum.", fs=86), t="koyu")
+
+# 5 — Nasıl işler (emlakçının gözünden)
+steps = [("Başvurun", "Ofisinizi, ilçenizi ve çalıştığınız mahalleleri yazın."),
+         ("Tanışalım", "Sizi arıyorum; bölgenizi, uzmanlığınızı ve çalışma şeklinizi konuşuyoruz."),
+         ("Talep gelsin", "Bölgenizden müşteri ya da portföy geldiğinde sizi arıyorum."),
+         ("Tanıştırayım", "Telefonla ya da WhatsApp'tan sizi müşteriyle tanıştırıyorum.")]
+rows = "".join(f'<div style="display:flex;gap:34px;padding:32px 0;border-top:1.5px solid rgba(14,13,12,.16)"><div class="num" style="font-size:34px;width:60px;flex:none">0{i}</div>'
                f'<div><div style="font-weight:600;font-size:44px;letter-spacing:-.02em">{a}</div><div style="font-weight:400;font-size:32px;line-height:1.35;margin-top:8px;opacity:.75">{b}</div></div></div>'
                for i, (a, b) in enumerate(steps, 1))
-T["04-nasil-isler"] = page(f"""
-<div style="position:absolute;left:80px;right:80px;top:340px;--c:rgba(14,13,12,.16)">
+T["05-nasil-isler"] = page(f"""<div style="position:absolute;left:80px;right:80px;top:340px">
   <div class="k"><b>NASIL İŞLER?</b></div>
-  <h1 style="font-size:84px;margin:36px 0 50px"><em>4</em> adımda ağdasınız.</h1>
-  {rows}
-</div>""")
+  <h1 style="font-size:82px;margin:36px 0 46px">Talep bende, <em>iş</em> sizde.</h1>{rows}</div>""")
 
-# 5 — Karşılıklı (koyu)
-T["05-karsilikli"] = page("""
-<div style="position:absolute;left:80px;right:80px;top:360px">
-  <div class="k"><b>KARŞILIKLI</b></div>
-  <h1 style="font-size:104px;margin-top:40px">Siz bana,<br>ben <em>size.</em></h1>
-  <div style="display:flex;align-items:center;gap:30px;margin-top:90px">
-    <div class="card" style="flex:1;text-align:center;font-weight:600;font-size:40px">Sizin<br>bölgeniz</div>
-    <div style="font-size:70px;color:#E2B547">⇄</div>
-    <div class="card" style="flex:1;text-align:center;font-weight:600;font-size:40px">Gaziosmanpaşa<br>ve çevresi</div>
-  </div>
-  <p class="l" style="margin-top:70px">Komisyon paylaşımı her yönlendirmede, işin başında karşılıklı konuşularak netleşir.</p>
-</div>""", t="koyu")
+# 6 — Komisyon
+T["06-komisyon"] = page(hero("KOMİSYON",
+  "Paylaşımı işin <em>başında</em> konuşuruz.",
+  "Her yönlendirmede komisyon paylaşımını müşteriyle tanıştırmadan önce, açıkça ve karşılıklı netleştiriyoruz. Sürpriz yok.", fs=94), t="koyu")
 
-# 6 — Gizlilik
-T["06-gizlilik"] = page(photo() + """
-<div style="position:absolute;left:80px;right:80px;top:350px">
-  <div class="k"><b>GİZLİLİK</b></div>
-  <h1 style="font-size:90px;margin-top:40px">Adınız, ofisiniz, telefonunuz sitede <em>yayınlanmaz.</em></h1>
-  <p class="l" style="margin-top:50px;max-width:780px">Bilgileriniz yalnızca size müşteri yönlendirmek için kullanılır.</p>
-</div>""")
+# 7 — Başka şehir
+T["07-baska-sehir"] = page(photo() + hero("BAŞKA ŞEHİRDE Mİ ÇALIŞIYORSUNUZ?",
+  "Müşterim sizin <em>şehrinizde</em> ev ararsa, aradığım siz olun.",
+  "İstanbul dışından da katılabilirsiniz. Ağ bugün 57 ile yayılıyor."))
 
-# 7 — SSS: başka şehir
-T["07-baska-sehir"] = page("""
-<div style="position:absolute;left:80px;right:80px;top:360px">
-  <div class="k"><b>SIK SORULAN</b></div>
-  <h1 style="font-size:88px;margin-top:40px">"Başka şehirden katılabilir miyim?"</h1>
-  <div style="font-family:'Instrument Serif',serif;font-style:italic;font-size:360px;line-height:1;color:#7A5A0F;margin-top:40px">Evet.</div>
-  <p class="l" style="margin-top:30px">Ağ bugün 57 ile yayılıyor. Sizin şehriniz de içinde olsun.</p>
-</div>""")
-
-# 8 — İstanbul ilçeleri
-ist = [("Kadıköy", 72), ("Maltepe", 27), ("Başakşehir", 24), ("Beşiktaş", 21), ("Ataşehir", 18), ("Çekmeköy", 15)]
-bars = "".join(f'<div style="display:flex;align-items:center;gap:24px;margin-top:26px"><div style="width:250px;font-weight:500;font-size:34px">{a}</div>'
-               f'<div style="height:44px;width:{int(n/72*480)}px;background:#E2B547"></div><div class="num" style="font-size:34px">{n}</div></div>' for a, n in ist)
-T["08-istanbul"] = page(f"""
-<div style="position:absolute;left:80px;right:80px;top:350px">
-  <div class="k"><b>İSTANBUL</b> · İLÇEYE GÖRE EMLAKÇI</div>
-  <h1 style="font-size:80px;margin:36px 0 40px">İstanbul'da ağ en çok <em>nerede?</em></h1>
-  {bars}
-  <p class="l" style="margin-top:44px">+ 29 ilçe daha. Sizin ilçeniz eksikse yeriniz hazır.</p>
-</div>""")
-
-# 9 — İstanbul dışı (koyu)
-il = [("Muğla", 56), ("İzmir", 47), ("Çanakkale", 38), ("Bursa", 35), ("Antalya", 33), ("Ankara", 30)]
-grid = "".join(f'<div class="card"><div class="num" style="font-size:96px;letter-spacing:-.04em;line-height:1">{n}</div><div style="font-weight:500;font-size:34px;margin-top:10px">{a}</div></div>' for a, n in il)
-T["09-anadolu"] = page(f"""
-<div style="position:absolute;left:80px;right:80px;top:350px">
-  <div class="k"><b>İSTANBUL DIŞINDA</b> · İLE GÖRE EMLAKÇI</div>
-  <h1 style="font-size:80px;margin:36px 0 50px">Müşteriniz yazlık mı arıyor? <em>Tanıdık</em> hazır.</h1>
-  <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px">{grid}</div>
-  <p class="l" style="margin-top:44px">+ 50 il daha.</p>
-</div>""", t="koyu")
-
-# 10 — Uzmanlık
+# 8 — Uzmanlık
 uz = ["Satılık konut", "Kiralık konut", "Ticari", "Arsa / tarla", "Proje / yeni yapı", "Yazlık / turistik"]
 chips = "".join(f'<span class="chip">{x}</span>' for x in uz)
-T["10-uzmanlik"] = page(photo() + f"""
-<div style="position:absolute;left:80px;right:80px;top:350px">
-  <div class="k"><b>UZMANLIĞINIZ</b></div>
-  <h1 style="font-size:90px;margin-top:40px">Hangi alanda <em>güçlüsünüz?</em></h1>
-  <p class="l" style="margin-top:36px;max-width:820px">Başvururken seçin; müşteriyi doğru uzmana yönlendirelim.</p>
-  <div style="display:flex;flex-wrap:wrap;gap:18px;margin-top:50px;max-width:920px">{chips}</div>
-</div>""", cta="Başvurun")
+T["08-uzmanlik"] = page(photo() + hero("UZMANLIĞINIZ",
+  "Arsa talebi arsa <em>uzmanına</em> gider.",
+  "Başvururken uzmanlık alanınızı seçin; talebi doğru meslektaşa yönlendireyim.",
+  extra=f'<div style="display:flex;flex-wrap:wrap;gap:18px;margin-top:46px;max-width:920px">{chips}</div>'), cta="Başvurun")
+
+# 9 — Gizlilik / güven
+T["09-gizlilik"] = page(photo() + hero("GÜVEN",
+  "Bilgileriniz ilanda değil, <em>rehberimde.</em>",
+  "Adınız, ofisiniz ve telefonunuz sitede yayınlanmaz. Yalnızca size müşteri ve portföy yönlendirmek için kullanılır."))
+
+# 10 — Meslektaşlar zaten ağda
+T["10-meslektaslar"] = page("""<div style="position:absolute;left:80px;right:80px;top:380px">
+  <div class="k"><b>AĞDA</b> · AKTİF EMLAKÇI</div>
+  <div style="font-weight:500;font-size:280px;letter-spacing:-.06em;line-height:.95;margin-top:40px">1.819</div>
+  <div class="line" style="margin:56px 0"></div>
+  <h1 style="font-size:76px">Bölgenizden gelen talebi bir <em>meslektaşınız</em> almasın; siz alın.</h1>
+</div>""")
 
 with sync_playwright() as p:
     b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1920})
