@@ -22,10 +22,33 @@ MAX_SAYFA = 20  # Instagram carousel sınırı (kapak dahil)
 _ONC = next((p for p in (KIT / "portfoy_veri_onceki.json",
                          pathlib.Path("/home/claude/altinemlakgop-medya/_sablon/portfoy_veri.json")) if p.exists()), None)
 ONCEKI = {}
+ONCEKI_KAPAK = {}  # durum -> geçen haftanın kapağındaki portföy no'ları
 if _ONC:
     _o = json.loads(_ONC.read_text())
     if _o.get("hafta") != V.get("hafta"):
         ONCEKI = {(str(p["no"]), p["durum"]): p["fiyat"] for p in _o.get("portfoyler", [])}
+        for _d in ("Satılık", "Kiralık"):
+            ONCEKI_KAPAK[_d] = [str(x) for x in (_o.get("kapak", {}).get(_d)
+                                or [p["no"] for p in _o.get("portfoyler", []) if p["durum"] == _d][:3])]
+
+# KAPAK SEÇİMİ (kullanıcı isteği, 7 Aralık 2026): kapak fotoğrafları bir önceki haftanın kapağına
+# benzemesin; kapakta GÖRSELİ İYİ portföyler kullanılsın. Görev her hafta fotoğraflara bakıp
+# portfoy_veri.json'a "kapak": {"Satılık": [no, no, no], "Kiralık": [...]} yazar
+# (aydınlık, ferah iç mekân / manzara / dikkat çekici dış cephe; harita, uydu, karanlık, dağınık
+# fotoğraflar ve geçen haftanın kapağındaki portföyler hariç). Yoksa otomatik: geçen haftanın
+# kapağında olmayan ilk 3 portföy.
+def kapak_sec(lst, durum):
+    sec = [str(x) for x in V.get("kapak", {}).get(durum, [])]
+    by = {str(p["no"]): p for p in lst}
+    out = [by[n] for n in sec if n in by]
+    eski = set(ONCEKI_KAPAK.get(durum, []))
+    for p in lst:
+        if len(out) >= 3: break
+        if p not in out and str(p["no"]) not in eski and p["tur"] not in ("Arsa", "Tarla"): out.append(p)
+    for p in lst:
+        if len(out) >= 3: break
+        if p not in out: out.append(p)
+    return out[:3]
 
 def dusus(p):
     """Fiyat düştüyse eski fiyatı, değilse None döndürür."""
@@ -159,7 +182,7 @@ def kapak(lst, durum):
         f'<path d="M540,900 L{540+2200*math.cos(2*math.pi*i/32):.0f},{900+2200*math.sin(2*math.pi*i/32):.0f} '
         f'L{540+2200*math.cos(2*math.pi*(i+1)/32):.0f},{900+2200*math.sin(2*math.pi*(i+1)/32):.0f} Z" '
         f'fill="{"#000" if kir else "#F3BD48"}" opacity="{.07 if kir else .09}"/>' for i in range(0, 32, 2))
-    sec = lst[:3]
+    sec = kapak_sec(lst, durum)
     pos = [(134, 80, -6), (395, 40, 1), (656, 100, 6)]
     cards = ""
     for (x, y, r), p in zip(pos, sec):
