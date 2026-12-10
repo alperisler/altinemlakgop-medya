@@ -50,6 +50,12 @@ def kapak_sec(lst, durum):
         if p not in out: out.append(p)
     return out[:3]
 
+# YENİ PORTFÖY (kullanıcı isteği, 10 Aralık 2026): geçen haftanın bülteninde olmayan portföylere
+# sayfada (fiyatın üstünde), kapak kartında ve açıklamada "YENİ PORTFÖY" etiketi.
+# Geçen haftanın verisi yoksa (ONCEKI boş) etiket konmaz.
+def yeni(p):
+    return bool(ONCEKI) and (str(p["no"]), p["durum"]) not in ONCEKI
+
 def dusus(p):
     """Fiyat düştüyse eski fiyatı, değilse None döndürür."""
     eski = p.get("onceki_fiyat") or ONCEKI.get((str(p["no"]), p["durum"]))
@@ -133,6 +139,9 @@ def sayfa(p, i, n, renk):
     eski = dusus(p)
     dus_html = (f'<div class="dus"><span>▼ FİYAT DÜŞTÜ</span><s>{tl(eski)} ₺{" / ay" if p["durum"] == "Kiralık" else ""}</s></div>'
                 if eski else "")
+    if yeni(p):
+        dus_html = '<div class="dus"><span>★ YENİ PORTFÖY</span></div>'
+
     return page(1080, 1350, "k", f"""
 <img class="ph" src="{foto(p)}"><div class="shade"></div>
 <div class="top"><span class="pill" style="{pill_bg}">{p['durum'].upper()}</span><span class="cnt">{i:02d} / {n:02d}</span></div>
@@ -173,6 +182,7 @@ KCSS = """
 """
 
 RIB = '<span class="rib">▼ FİYAT DÜŞTÜ</span>'
+RIB_YENI = '<span class="rib" style="right:auto;left:-10px">★ YENİ</span>'
 
 def kapak(lst, durum):
     import math
@@ -188,7 +198,7 @@ def kapak(lst, durum):
     for (x, y, r), p in zip(pos, sec):
         pr = tl(p["fiyat"]) + " ₺" + ("<s> / ay</s>" if kir else "")
         cards += (f'<div class="cd" style="left:{x}px;top:{y}px;transform:rotate({r}deg)">'
-                  f'<img src="{foto(p)}">{RIB if dusus(p) else ""}<div class="pr">{pr}</div>'
+                  f'<img src="{foto(p)}">{RIB_YENI if yeni(p) else (RIB if dusus(p) else "")}<div class="pr">{pr}</div>'
                   f'<div class="lb">{(p.get("oda") or p["tur"])} · {p["mahalle"]}</div></div>')
     konut = [p["fiyat"] for p in lst if p["tur"] in ("Daire", "Residence")] or [p["fiyat"] for p in lst]
     alt = min(konut)
@@ -236,6 +246,7 @@ def aciklama(lst, durum):
         kc = " · Kiracılı" if (p.get("kiracili") and durum == "Satılık") else ""
         eski = dusus(p)
         if eski: kc += f" · 🔻 FİYAT DÜŞTÜ (önceki {tl(eski)} ₺)"
+        if yeni(p): kc = " · 🆕 YENİ" + kc
         url = p.get("url") or ("https://www." + p["link"])
         satir.append(f"{i:02d}) {p['baslik']} · {f}{kc}{ek}\n{url}")
     tam = bas + "\n\n".join(satir) + son
@@ -262,6 +273,7 @@ def uret():
         txt, yorum = aciklama(lst, durum)
         (d / "aciklama.txt").write_text(txt)
         if yorum: (d / "ilk_yorum.txt").write_text(yorum)
+        print("yeni:", [p["no"] for p in lst if yeni(p)])
         print("fiyatı düşen:", [(p["no"], dusus(p), p["fiyat"]) for p in lst if dusus(p)])
         print(durum, len(lst), "sayfa +1 kapak · açıklama", u16(txt), "· ilk yorum", u16(yorum))
 
