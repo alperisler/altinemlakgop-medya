@@ -58,7 +58,7 @@ T["kira-kasim_01_dikey-4x5"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', tag='KİRA ARTIŞI', h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:100px">
   <div style="width:120px;height:14px;background:#000;margin-bottom:40px"></div>
-  <h1 style="font-weight:900;font-size:92px;line-height:1.0">Kasım ayı kira artış oranı açıklandı</h1>
+  <h1 style="font-weight:300;font-size:92px;line-height:1.0">Kasım ayı kira artış <b>oranı açıklandı</b></h1>
   <div class="rate" style="font-size:300px;margin-top:40px"><small>%</small>{RATE}</div>
   <p style="font-weight:500;font-size:34px;line-height:1.35;margin-top:30px;max-width:900px">Kasımda yenilenen konut ve iş yeri kira sözleşmeleri için yasal üst sınır. <span style="font-weight:400;opacity:.8">(TÜFE 12 aylık ortalama)</span></p>
 </div>
@@ -69,7 +69,7 @@ T["kira-kasim_02_kare-1x1"] = P(1080, 1080, "k", f"""
 {head('yatay_siyah-zemin', h=104)}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">TÜFE 12 AYLIK ORTALAMA</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:34px">Kasım ayı kira<br>artış oranı</h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:34px">Kasım ayı kira<br><b>artış oranı</b></h1>
   <div class="rate" style="font-size:270px;color:var(--y);margin-top:26px"><small>%</small>{RATE}</div>
 </div>
 {footer('fy', 120, addr=False)}""")
@@ -80,7 +80,7 @@ T["kira-kasim_03_carousel-4x5_1-kapak"] = P(1080, 1350, "k", f"""
 {head('yatay_siyah-zemin', N, 0, col='color:var(--y)')}
 <div style="padding:0 64px;margin-top:130px">
   <span class="tag" style="background:var(--y);color:#000">KASIM 2026</span>
-  <h1 style="font-weight:900;font-size:104px;line-height:.98;margin-top:40px">Kira artış<br>oranı<br>açıklandı</h1>
+  <h1 style="font-weight:300;font-size:104px;line-height:.98;margin-top:40px">Kira artış<br>oranı<br><b>açıklandı</b></h1>
   <div class="rate" style="font-size:280px;color:var(--y);margin-top:40px"><small>%</small>{RATE}</div>
 </div>
 <div style="margin-top:auto;padding:0 64px 64px;display:flex;justify-content:flex-end;font-weight:700;font-size:32px;color:var(--y);letter-spacing:.06em">KAYDIRIN →</div>""")
@@ -104,7 +104,7 @@ T["kira-kasim_03_carousel-4x5_3-hesaplama"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', N, 2, h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:#000;color:var(--y)">KİRA HESAPLAMA</span>
-  <h1 style="font-weight:900;font-size:72px;line-height:1.0;margin-top:30px">Yeni kiranız<br>ne kadar olacak?</h1>
+  <h1 style="font-weight:300;font-size:72px;line-height:1.0;margin-top:30px">Yeni kiranız<br><b>ne kadar olacak?</b></h1>
   <p style="font-weight:500;font-size:32px;margin:18px 0 30px">Mevcut kira × 1,3123 = azami yeni kira</p>
   {table()}
   <p style="font-weight:400;font-size:24px;line-height:1.4;margin-top:24px;opacity:.85">Tabloda azami oran uygulanmıştır; taraflar daha düşük bir artışta anlaşabilir.</p>
@@ -115,7 +115,7 @@ T["kira-kasim_03_carousel-4x5_4-trend"] = P(1080, 1350, "k", f"""
 {head('yatay_siyah-zemin', N, 3, col='color:var(--y)')}
 <div style="padding:0 64px;margin-top:90px">
   <span class="tag" style="background:var(--y);color:#000">2026 TRENDİ</span>
-  <h1 style="font-weight:900;font-size:88px;line-height:1.0;margin-top:34px">Tavan oran<br><span style="color:var(--y)">6 aydır geriliyor.</span></h1>
+  <h1 style="font-weight:300;font-size:88px;line-height:1.0;margin-top:34px">Tavan oran<br><span style="color:var(--y)">6 aydır geriliyor.</span></h1>
   <p style="font-weight:400;font-size:32px;margin-top:22px;opacity:.85">Haziran %32,24 → Kasım %31,23</p>
 </div>
 <div style="margin-top:auto;padding:0 64px 64px">{bars(400, 'var(--y)', '#3a3a3a', '#fff')}</div>""")
@@ -123,7 +123,7 @@ T["kira-kasim_03_carousel-4x5_4-trend"] = P(1080, 1350, "k", f"""
 T["kira-kasim_03_carousel-4x5_5-kapanis"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', N, 4, h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:130px">
-  <h1 style="font-weight:900;font-size:104px;line-height:1.02">Kiranızı doğru belirleyelim.</h1>
+  <h1 style="font-weight:300;font-size:104px;line-height:1.02">Kiranızı <b>doğru belirleyelim.</b></h1>
   <p style="font-weight:500;font-size:36px;line-height:1.35;margin-top:40px;max-width:900px">Yasal artış hesabı, bölgedeki güncel kira değerleri ve sözleşme yenileme için ofisimizi arayın.</p>
   <div style="margin-top:64px;background:#000;color:var(--y);font-weight:900;font-size:96px;padding:30px 40px;border-radius:10px;display:inline-block;letter-spacing:.01em">{PHONE}</div>
 </div>
@@ -134,7 +134,7 @@ T["kira-kasim_04_story-9x16_1-oran"] = P(1080, 1920, "k", f"""
 <div style="padding:150px 80px 0"><img src="{logo('yatay_siyah-zemin')}" style="height:120px;margin-left:-12px"></div>
 <div style="padding:0 80px;margin-top:170px">
   <span class="tag" style="background:var(--y);color:#000">TÜİK · 3 KASIM 2026</span>
-  <h1 style="font-weight:900;font-size:120px;line-height:.98;margin-top:44px">Kasım ayı<br>kira artış<br>oranı</h1>
+  <h1 style="font-weight:300;font-size:120px;line-height:.98;margin-top:44px">Kasım ayı<br>kira artış<br><b>oranı</b></h1>
   <div class="rate" style="font-size:290px;color:var(--y);margin-top:50px"><small>%</small>{RATE}</div>
   <p style="font-weight:400;font-size:38px;line-height:1.35;margin-top:44px;opacity:.9">Kasımda yenilenen kira sözleşmeleri için yasal üst sınır.</p>
 </div>
@@ -143,7 +143,7 @@ T["kira-kasim_04_story-9x16_1-oran"] = P(1080, 1920, "k", f"""
 T["kira-kasim_04_story-9x16_2-hesaplama"] = P(1080, 1920, "w", f"""
 <div class="y" style="height:640px;padding:150px 80px 0">
   <img src="{logo('yatay_sari-zemin')}" style="height:120px;margin-left:-14px">
-  <h1 style="font-weight:900;font-size:104px;line-height:1.0;margin-top:70px">Yeni kiranız<br>ne kadar olacak?</h1>
+  <h1 style="font-weight:300;font-size:104px;line-height:1.0;margin-top:70px">Yeni kiranız<br><b>ne kadar olacak?</b></h1>
 </div>
 <div style="padding:70px 80px 0">
   <p style="font-weight:700;font-size:40px;margin-bottom:40px">Mevcut kira × 1,3123</p>
@@ -158,7 +158,7 @@ T["kira-kasim_04_story-9x16_3-iletisim"] = P(1080, 1920, "w", f"""
 </div>
 <div style="padding:90px 80px 0;flex:1">
   <div class="tag" style="background:#000;color:var(--y)">KİRA DANIŞMANLIĞI</div>
-  <h1 style="font-weight:900;font-size:96px;line-height:1.02;margin-top:36px">Kiranızı doğru<br>belirleyelim.</h1>
+  <h1 style="font-weight:300;font-size:96px;line-height:1.02;margin-top:36px">Kiranızı doğru<br><b>belirleyelim.</b></h1>
   <div style="margin-top:56px;display:flex;flex-direction:column;gap:34px;font-size:40px">
     <div style="display:flex;gap:22px;align-items:center;font-weight:800;font-size:56px"><span style="display:inline-flex;width:56px;stroke:#000">{PH}</span>{PHONE}</div>
     <div style="display:flex;gap:22px;align-items:center;font-weight:700"><span style="display:inline-flex;width:48px;stroke:#000">{IGI}</span>{IG}</div>

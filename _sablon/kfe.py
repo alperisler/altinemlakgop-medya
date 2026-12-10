@@ -45,7 +45,7 @@ T = {}
 T[f"{SLUG}_01_dikey-4x5"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', tag='KONUT FİYATLARI', h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:56px">
-  <h1 style="font-weight:900;font-size:66px;line-height:1.02">{AY} {YIL}'da konut<br>fiyatları yıllık</h1>
+  <h1 style="font-weight:300;font-size:66px;line-height:1.02">{AY} {YIL}'da konut<br><b>fiyatları yıllık</b></h1>
   <div class="rate" style="font-size:230px;margin-top:24px"><small>%</small>{num(TR['yillik'])}</div>
   <div style="font-size:30px;font-weight:700;margin-top:6px">arttı · TCMB Konut Fiyat Endeksi</div>
   <div style="margin-top:22px">{badge(TR['reel_yillik'], 'enflasyon düşülünce', '#000', Y, 26)}</div>
@@ -63,7 +63,7 @@ T[f"{SLUG}_02_carousel-4x5_1-kapak"] = P(1080, 1350, "k", f"""
 <div style="position:absolute;right:40px;bottom:110px">{house(Y, 330)}</div>
 <div style="padding:0 64px;margin-top:110px;position:relative">
   <span class="tag" style="background:var(--y);color:#000">TCMB · {up(AY)} {YIL}</span>
-  <h1 style="font-weight:900;font-size:100px;line-height:.98;margin-top:40px">Konut fiyatları<br>açıklandı</h1>
+  <h1 style="font-weight:300;font-size:100px;line-height:.98;margin-top:40px">Konut fiyatları<br><b>açıklandı</b></h1>
   <div class="rate" style="font-size:220px;color:var(--y);margin-top:40px"><small>%</small>{num(TR['yillik'])}</div>
   <div style="font-size:30px;font-weight:600;margin-top:14px;opacity:.85">1 yılda artış · Türkiye</div>
 </div>
@@ -73,7 +73,7 @@ T[f"{SLUG}_02_carousel-4x5_2-gostergeler"] = P(1080, 1350, "w", f"""
 {head('yatay_beyaz-zemin', N, 1, h=84, ml=0)}
 <div style="padding:0 64px;margin-top:60px">
   <span class="tag" style="background:#000;color:var(--y)">ÖNE ÇIKANLAR</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">{AY} ayında<br>konut fiyatları</h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:30px">{AY} ayında<br><b>konut fiyatları</b></h1>
 </div>
 <div style="padding:0 64px;margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:22px">
   {card('İSTANBUL · 1 YILDA', pct(IST['yillik']), 'son 1 ayda ' + pct(IST['aylik'], 1, True), dark=True, accent=True)}
@@ -89,14 +89,14 @@ T[f"{SLUG}_02_carousel-4x5_3-trend"] = P(1080, 1350, "k", f"""
 {head('yatay_siyah-zemin', N, _K + 1, col='color:var(--y)')}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">SON 12 AYDA ARTIŞ</span>
-  <h1 style="font-weight:900;font-size:80px;line-height:1.02;margin-top:30px">İstanbul<br><span style="color:var(--y)">Türkiye'nin önünde</span></h1>
+  <h1 style="font-weight:300;font-size:80px;line-height:1.02;margin-top:30px">İstanbul<br><span style="color:var(--y)">Türkiye'nin önünde</span></h1>
   <p style="font-size:28px;opacity:.75;margin-top:16px">Konut fiyatları · geçen yılın aynı ayına göre % artış</p>
 </div>
 <div style="margin-top:auto;padding:0 34px 80px">{two_lines(1012, 600, fs=26)}</div>""" if IST["yillik"] >= TR["yillik"] else f"""
 {head('yatay_siyah-zemin', N, _K + 1, col='color:var(--y)')}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">SON 12 AYDA ARTIŞ</span>
-  <h1 style="font-weight:900;font-size:80px;line-height:1.02;margin-top:30px">İstanbul ve<br><span style="color:var(--y)">Türkiye</span></h1>
+  <h1 style="font-weight:300;font-size:80px;line-height:1.02;margin-top:30px">İstanbul ve<br><span style="color:var(--y)">Türkiye</span></h1>
   <p style="font-size:28px;opacity:.75;margin-top:16px">Konut fiyatları · geçen yılın aynı ayına göre % artış</p>
 </div>
 <div style="margin-top:auto;padding:0 34px 80px">{two_lines(1012, 600, fs=26)}</div>""")
@@ -105,7 +105,7 @@ T[f"{SLUG}_02_carousel-4x5_4-reel"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', N, _K + 2, h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:#000;color:var(--y)">ENFLASYON DÜŞÜLÜNCE</span>
-  <h1 style="font-weight:900;font-size:80px;line-height:1.02;margin-top:30px">Fiyatlar enflasyonun<br>{'altında kaldı' if TR['reel_yillik'] < 0 else 'üzerinde arttı'}</h1>
+  <h1 style="font-weight:300;font-size:80px;line-height:1.02;margin-top:30px">Fiyatlar enflasyonun<br><b>{'altında kaldı' if TR['reel_yillik'] < 0 else 'üzerinde arttı'}</b></h1>
   <p style="font-size:28px;margin-top:16px;max-width:900px">Fiyat artışından enflasyonu düştüğümüzde kalan gerçek değişim</p>
 </div>
 <div style="padding:0 64px;margin-top:60px">{reel_bars(952, 520, fs=28)}</div>
@@ -115,7 +115,7 @@ T[f"{SLUG}_02_carousel-4x5_5-istanbul-m2"] = P(1080, 1350, "w", f"""
 {head('yatay_beyaz-zemin', N, _K + 3, h=84, ml=0)}
 <div style="padding:0 64px;margin-top:60px">
   <span class="tag" style="background:#000;color:var(--y)">İSTANBUL · {up(B['donem'])}</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">Metrekare fiyatı<br>ve kirası</h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:30px">Metrekare fiyatı<br><b>ve kirası</b></h1>
 </div>
 <div style="padding:0 64px;margin-top:50px;display:flex;flex-direction:column;gap:24px">
   <div style="display:flex;align-items:center;gap:28px;border-top:3px solid #000;padding-top:26px">
@@ -134,7 +134,7 @@ T[f"{SLUG}_02_carousel-4x5_5-istanbul-m2"] = P(1080, 1350, "w", f"""
 T[f"{SLUG}_02_carousel-4x5_6-kapanis"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', N, _K + 4, h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:130px">
-  <h1 style="font-weight:900;font-size:100px;line-height:1.02">Evinizin bugünkü değeri ne?</h1>
+  <h1 style="font-weight:300;font-size:100px;line-height:1.02">Evinizin bugünkü <b>değeri ne?</b></h1>
   <p style="font-weight:500;font-size:36px;line-height:1.35;margin-top:40px;max-width:900px">Gaziosmanpaşa ve çevresinde güncel verilerle ücretsiz değerleme için ofisimizi arayın.</p>
   <div style="margin-top:64px;background:#000;color:var(--y);font-weight:900;font-size:96px;padding:30px 40px;border-radius:10px;display:inline-block">{PHONE}</div>
 </div>
@@ -144,7 +144,7 @@ T[f"{SLUG}_03_story-9x16_1-ozet"] = P(1080, 1920, "k", f"""
 <div style="padding:150px 80px 0"><img src="{logo('yatay_siyah-zemin')}" style="height:120px;margin-left:-12px"></div>
 <div style="padding:0 80px;margin-top:80px">
   <span class="tag" style="background:var(--y);color:#000">TCMB · KONUT FİYATLARI</span>
-  <h1 style="font-weight:900;font-size:92px;line-height:1.0;margin-top:40px">{AY} {YIL}'da konut<br>fiyatları yıllık</h1>
+  <h1 style="font-weight:300;font-size:92px;line-height:1.0;margin-top:40px">{AY} {YIL}'da konut<br><b>fiyatları yıllık</b></h1>
   <div class="rate" style="font-size:250px;color:var(--y);margin-top:30px"><small>%</small>{num(TR['yillik'])}</div>
   <div style="margin-top:26px">{badge(TR['reel_yillik'], 'enflasyon düşülünce', Y, '#000', 32)}</div>
 </div>
@@ -154,7 +154,7 @@ T[f"{SLUG}_03_story-9x16_1-ozet"] = P(1080, 1920, "k", f"""
 T[f"{SLUG}_03_story-9x16_2-istanbul"] = P(1080, 1920, "w", f"""
 <div class="y" style="height:640px;padding:150px 80px 0">
   <img src="{logo('yatay_sari-zemin')}" style="height:120px;margin-left:-14px">
-  <h1 style="font-weight:900;font-size:100px;line-height:1.0;margin-top:70px">İstanbul'da<br>metrekare fiyatı</h1>
+  <h1 style="font-weight:300;font-size:100px;line-height:1.0;margin-top:70px">İstanbul'da<br><b>metrekare fiyatı</b></h1>
 </div>
 <div style="padding:70px 80px 0">
   <div class="rate" style="font-size:190px">{thou(B['fiyat_m2'])} <span style="font-size:70px">TL</span></div>

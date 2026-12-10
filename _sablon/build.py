@@ -23,6 +23,7 @@ BASE = FONTS + """
 body{font-family:Canaro,sans-serif;-webkit-font-smoothing:antialiased}
 .c{position:relative;overflow:hidden;display:flex;flex-direction:column}
 .y{background:var(--y);color:var(--k)} .k{background:var(--k);color:var(--w)} .w{background:var(--w);color:var(--k)}
+h1 span,h1 b,.h1 span,.h1 b{font-weight:900}
 .tag{display:inline-block;font-weight:800;letter-spacing:.14em;font-size:26px;padding:12px 22px;border-radius:6px}
 .foot{margin-top:auto;display:flex;flex-direction:column;justify-content:center;gap:10px;padding:0 64px}
 .foot .row{display:flex;align-items:center;gap:36px;font-weight:700;font-size:32px;letter-spacing:.02em}
@@ -61,7 +62,7 @@ T["01_dikey-4x5_bilgi"] = page(1080, 1350, "y", f"""
 </div>
 <div style="padding:0 64px;margin-top:130px">
   <div style="width:120px;height:14px;background:#000;margin-bottom:44px"></div>
-  <h1 style="font-weight:900;font-size:112px;line-height:1.0;letter-spacing:-.01em">Ev alırken tapuda nelere dikkat etmeli?</h1>
+  <h1 style="font-weight:300;font-size:112px;line-height:1.0;letter-spacing:0">Ev alırken tapuda nelere <b>dikkat etmeli?</b></h1>
   <p style="font-weight:500;font-size:38px;line-height:1.35;margin-top:44px;max-width:860px">Satış öncesi kontrol etmeniz gereken üç kritik başlığı derledik.</p>
 </div>
 {footer('fk', 160)}""")
@@ -70,7 +71,7 @@ T["01_dikey-4x5_bilgi"] = page(1080, 1350, "y", f"""
 T["02_kare-1x1_cagri"] = page(1080, 1080, "k", f"""
 <div style="padding:60px 64px 0"><img src="{logo('yatay_siyah-zemin')}" style="height:104px;margin-left:-12px"></div>
 <div style="padding:0 64px;margin-top:96px">
-  <h1 style="font-weight:900;font-size:100px;line-height:1.02;color:var(--y)">Evinizi satmak mı istiyorsunuz?</h1>
+  <h1 style="font-weight:300;font-size:100px;line-height:1.02;color:var(--y)">Evinizi <b>satmak mı istiyorsunuz?</b></h1>
   <p style="font-weight:400;font-size:38px;line-height:1.35;margin-top:34px;max-width:820px">Gaziosmanpaşa'da doğru fiyat ve doğru alıcı için bizi arayın.</p>
   <div style="display:inline-flex;align-items:center;gap:18px;margin-top:56px;background:var(--y);color:#000;font-weight:800;font-size:36px;padding:22px 34px;border-radius:8px;stroke:#000"><span style="display:inline-flex;width:38px">{PH}</span>{PHONE}</div>
 </div>
@@ -83,7 +84,7 @@ T["03_story-9x16_iletisim"] = page(1080, 1920, "w", f"""
 </div>
 <div style="padding:90px 80px 0;flex:1">
   <div class="tag" style="background:#000;color:var(--y)">BİZE ULAŞIN</div>
-  <h1 style="font-weight:900;font-size:96px;line-height:1.02;margin-top:36px">Ofisimize<br>bekleriz.</h1>
+  <h1 style="font-weight:300;font-size:96px;line-height:1.02;margin-top:36px">Ofisimize<br><b>bekleriz.</b></h1>
   <div style="margin-top:56px;display:flex;flex-direction:column;gap:34px;font-size:40px">
     <div style="display:flex;gap:22px;align-items:center;font-weight:800;font-size:56px"><span style="display:inline-flex;width:56px;stroke:#000">{PH}</span>{PHONE}</div>
     <div style="display:flex;gap:22px;align-items:center;font-weight:700"><span style="display:inline-flex;width:48px;stroke:#000">{IGI}</span>{IG}</div>
@@ -99,7 +100,7 @@ T["04_carousel-4x5_1-kapak"] = page(1080, 1350, "k", f"""
 </div>
 <div style="padding:0 64px;margin-top:150px">
   <span class="tag" style="background:var(--y);color:#000">KONTROL LİSTESİ</span>
-  <h1 style="font-weight:900;font-size:124px;line-height:.98;margin-top:40px">Tapu<br>öncesi<br><span style="color:var(--y)">3 kontrol.</span></h1>
+  <h1 style="font-weight:300;font-size:124px;line-height:.98;margin-top:40px">Tapu<br>öncesi<br><span style="color:var(--y)">3 kontrol.</span></h1>
 </div>
 <div style="margin-top:auto;padding:0 64px 64px;display:flex;justify-content:flex-end;font-weight:700;font-size:32px;color:var(--y);letter-spacing:.06em">KAYDIRIN →</div>""")
 
@@ -122,7 +123,7 @@ T["04_carousel-4x5_3-kapanis"] = page(1080, 1350, "y", f"""
   <img src="{logo('yatay_sari-zemin')}" style="height:118px;margin-left:-14px">{dots(3,2)}
 </div>
 <div style="padding:0 64px;margin-top:150px">
-  <h1 style="font-weight:900;font-size:104px;line-height:1.02">Sürecin her adımında yanınızdayız.</h1>
+  <h1 style="font-weight:300;font-size:104px;line-height:1.02">Sürecin her <b>adımında yanınızdayız.</b></h1>
   <p style="font-weight:500;font-size:38px;margin-top:40px">Sorularınız için ofisimizi arayın.</p>
   <div style="margin-top:70px;background:#000;color:var(--y);font-weight:900;font-size:96px;padding:30px 40px;border-radius:10px;display:inline-block;letter-spacing:.01em">{PHONE}</div>
 </div>

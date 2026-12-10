@@ -32,7 +32,7 @@ EXTRA = """
 .kick{display:inline-flex;align-items:center;gap:12px;font-weight:700;font-size:25px;letter-spacing:.14em}
 .kick:before{content:"";width:46px;height:6px;background:var(--y)}
 .y .kick:before{background:#000}
-.h1{font-weight:900;font-size:92px;line-height:.98;letter-spacing:-.01em}
+.h1{font-weight:300;font-size:92px;line-height:.98;letter-spacing:0}
 .h2{font-weight:900;font-size:76px;line-height:1.0;letter-spacing:-.01em}
 .lead{font-weight:400;font-size:33px;line-height:1.38}
 .body{position:relative;z-index:2;padding:40px 64px 0;flex:1;min-height:0;display:flex;flex-direction:column}

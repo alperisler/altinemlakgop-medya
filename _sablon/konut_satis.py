@@ -39,7 +39,7 @@ T = {}
 T[f"{SLUG}_01_dikey-4x5"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', tag='KONUT SATIŞLARI', h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:56px">
-  <h1 style="font-weight:900;font-size:66px;line-height:1.02">{AY} {YIL}'da Türkiye'de<br>satılan konut</h1>
+  <h1 style="font-weight:300;font-size:66px;line-height:1.02">{AY} {YIL}'da Türkiye'de<br><b>satılan konut</b></h1>
   <div class="big" style="font-size:210px;margin-top:20px">{thou(TR['satis'])}</div>
   <div style="margin-top:22px">{badge(TR['yillik_degisim'], 'geçen yılın aynı ayına göre', '#000', Y, 28)}</div>
 </div>
@@ -61,7 +61,7 @@ T[f"{SLUG}_02_carousel-4x5_1-kapak"] = P(1080, 1350, "k", f"""
 <div style="position:absolute;right:40px;bottom:110px;opacity:.95">{house(Y, 330)}</div>
 <div style="padding:0 64px;margin-top:110px;position:relative">
   <span class="tag" style="background:var(--y);color:#000">TÜİK · {up(AY)} {YIL}</span>
-  <h1 style="font-weight:900;font-size:100px;line-height:.98;margin-top:40px">Konut<br>satışları<br>açıklandı</h1>
+  <h1 style="font-weight:300;font-size:100px;line-height:.98;margin-top:40px">Konut<br>satışları<br><b>açıklandı</b></h1>
   <div class="big" style="font-size:190px;color:var(--y);margin-top:40px">{thou(TR['satis'])}</div>
   <div style="font-size:30px;font-weight:600;margin-top:14px;opacity:.85">konut satıldı</div>
   <div style="margin-top:28px">{badge(TR['yillik_degisim'], 'geçen yıla göre', Y, '#000', 28)}</div>
@@ -72,7 +72,7 @@ T[f"{SLUG}_02_carousel-4x5_2-karsilastirma"] = P(1080, 1350, "k", f"""
 {head('yatay_siyah-zemin', N, _K + 1, col='color:var(--y)')}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">TÜRKİYE · İSTANBUL · GAZİOSMANPAŞA</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">Geçen yıl, geçen ay<br>ve <span style="color:var(--y)">bu ay</span></h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:30px">Geçen yıl, geçen ay<br>ve <span style="color:var(--y)">bu ay</span></h1>
 </div>
 <div style="padding:0 34px;margin-top:50px">{bars3(G3, 1012, 600, fs=26)}</div>
 <div style="padding:0 64px;margin-top:10px;display:flex;justify-content:space-around;font-size:28px">
@@ -85,7 +85,7 @@ T[f"{SLUG}_02_carousel-4x5_3-istanbul"] = P(1080, 1350, "w", f"""
 {head('yatay_beyaz-zemin', N, _K + 2, h=84, ml=0)}
 <div style="padding:0 64px;margin-top:60px">
   <span class="tag" style="background:#000;color:var(--y)">İSTANBUL</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">{thou(IST['satis'])} konutun<br>dağılımı</h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:30px">{thou(IST['satis'])} konutun<br><b>dağılımı</b></h1>
 </div>
 <div style="display:flex;align-items:center;gap:50px;padding:0 64px;margin-top:50px">
   {donut([('İkinci el', IST['ikinci_el'], '#000'), ('Sıfır', IST['ilk_el'], Y)], 430, txt='#000', center='%' + num(100-ist_first,0), sub='ikinci el')}
@@ -105,7 +105,7 @@ T[f"{SLUG}_02_carousel-4x5_4-ilceler"] = P(1080, 1350, "k", f"""
 {head('yatay_siyah-zemin', N, _K + 3, col='color:var(--y)')}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">GAZİOSMANPAŞA VE ÇEVRESİ</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">Bölgemizde<br>{AY} satışları</h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:30px">Bölgemizde<br><b>{AY} satışları</b></h1>
   <p style="font-size:26px;opacity:.7;margin-top:16px">Konut satış adedi · yanında geçen yılın aynı ayına göre değişim</p>
 </div>
 <div style="padding:0 64px;margin-top:44px">{hbars(ROWS, 952, rh=86, fs=30, lw=270, vw=200)}</div>
@@ -114,7 +114,7 @@ T[f"{SLUG}_02_carousel-4x5_4-ilceler"] = P(1080, 1350, "k", f"""
 T[f"{SLUG}_02_carousel-4x5_5-kapanis"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', N, _K + 4, h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:130px">
-  <h1 style="font-weight:900;font-size:100px;line-height:1.02">Evinizi doğru fiyata satalım.</h1>
+  <h1 style="font-weight:300;font-size:100px;line-height:1.02">Evinizi doğru <b>fiyata satalım.</b></h1>
   <p style="font-weight:500;font-size:36px;line-height:1.35;margin-top:40px;max-width:900px">Gaziosmanpaşa'daki güncel satış verileriyle evinizin değerini birlikte belirleyelim.</p>
   <div style="margin-top:64px;background:#000;color:var(--y);font-weight:900;font-size:96px;padding:30px 40px;border-radius:10px;display:inline-block">{PHONE}</div>
 </div>
@@ -124,7 +124,7 @@ T[f"{SLUG}_03_story-9x16_1-ozet"] = P(1080, 1920, "k", f"""
 <div style="padding:150px 80px 0"><img src="{logo('yatay_siyah-zemin')}" style="height:120px;margin-left:-12px"></div>
 <div style="padding:0 80px;margin-top:80px">
   <span class="tag" style="background:var(--y);color:#000">TÜİK · KONUT SATIŞLARI</span>
-  <h1 style="font-weight:900;font-size:92px;line-height:1.0;margin-top:40px">{AY} {YIL}'da<br>satılan konut</h1>
+  <h1 style="font-weight:300;font-size:92px;line-height:1.0;margin-top:40px">{AY} {YIL}'da<br><b>satılan konut</b></h1>
   <div class="big" style="font-size:220px;color:var(--y);margin-top:30px">{thou(TR['satis'])}</div>
   <div style="margin-top:26px">{badge(TR['yillik_degisim'], 'geçen yıla göre', Y, '#000', 32)}</div>
 </div>
@@ -135,7 +135,7 @@ T[f"{SLUG}_03_story-9x16_2-bolge"] = P(1080, 1920, "k", f"""
 <div style="padding:150px 80px 0"><img src="{logo('yatay_siyah-zemin')}" style="height:120px;margin-left:-12px"></div>
 <div style="padding:0 80px;margin-top:80px">
   <span class="tag" style="background:var(--y);color:#000">GAZİOSMANPAŞA VE ÇEVRESİ</span>
-  <h1 style="font-weight:900;font-size:92px;line-height:1.0;margin-top:40px">Gaziosmanpaşa'da<br><span style="color:var(--y)">{thou(GOP['satis'])} konut</span> satıldı</h1>
+  <h1 style="font-weight:300;font-size:92px;line-height:1.0;margin-top:40px">Gaziosmanpaşa'da<br><span style="color:var(--y)">{thou(GOP['satis'])} konut</span> satıldı</h1>
   <div style="margin-top:26px">{badge(GOP['yillik_degisim'], 'geçen yıla göre', Y, '#000', 32)}</div>
 </div>
 <div style="padding:0 80px;margin-top:80px">{hbars(ROWS, 920, rh=118, fs=34, lw=280, vw=200)}</div>

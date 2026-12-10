@@ -46,7 +46,7 @@ T["kira-gecmis_01_post-4x5"] = page(1080, 1350, "k", f"""
   <span class="tag" style="background:var(--y);color:#000">SON 12 AY</span>
 </div>
 <div style="padding:0 64px;margin-top:40px;display:flex;justify-content:space-between;align-items:flex-end">
-  <h1 style="font-weight:900;font-size:66px;line-height:1.0">Kasım ayı<br>kira artış oranı</h1>
+  <h1 style="font-weight:300;font-size:66px;line-height:1.0">Kasım ayı<br><b>kira artış oranı</b></h1>
   <div class="rate" style="font-size:150px;color:var(--y)"><small>%</small>31,23</div>
 </div>
 <div style="padding:0 64px;margin-top:22px;font-size:27px;font-weight:400;opacity:.85">1 yılda <b style="color:var(--y);font-weight:800">{DROP} puan</b> geriledi · TÜFE 12 aylık ortalama</div>
@@ -57,7 +57,7 @@ T["kira-gecmis_02_story-9x16"] = page(1080, 1920, "k", f"""
 <div style="padding:140px 72px 0"><img src="{logo('yatay_siyah-zemin')}" style="height:116px;margin-left:-12px"></div>
 <div style="padding:0 72px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">KİRA ARTIŞ ORANLARI · SON 12 AY</span>
-  <h1 style="font-weight:900;font-size:86px;line-height:1.0;margin-top:34px">Kasım ayı<br>kira artış oranı</h1>
+  <h1 style="font-weight:300;font-size:86px;line-height:1.0;margin-top:34px">Kasım ayı<br><b>kira artış oranı</b></h1>
   <div class="rate" style="font-size:230px;color:var(--y);margin-top:18px"><small>%</small>31,23</div>
   <div style="font-size:32px;font-weight:400;opacity:.85;margin-top:24px">1 yılda <b style="color:var(--y);font-weight:800">{DROP} puan</b> geriledi</div>
 </div>

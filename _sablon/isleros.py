@@ -258,7 +258,7 @@ cover = page(1080, 1350, "k", f"""
 <div style="position:relative;z-index:2;padding:0 64px;margin-top:96px;max-width:620px">
   <span class="tag" style="background:var(--y);color:#000">DANIŞMANLARIMIZA ÖZEL</span>
   <div style="margin:34px 0 0 -14px">{islogo(230)}</div>
-  <h1 style="font-weight:800;font-size:54px;line-height:1.08;margin-top:26px">Gayrimenkul<br>Danışmanının<br>Dijital Asistanı</h1>
+  <h1 style="font-weight:300;font-size:54px;line-height:1.08;margin-top:26px">Gayrimenkul<br>Danışmanının<br><b>Dijital Asistanı</b></h1>
   <div style="display:flex;align-items:center;gap:22px;margin-top:48px">
     <div style="font-weight:900;font-size:110px;line-height:.85;color:var(--y)">12</div>
     <div style="font-weight:500;font-size:30px;line-height:1.25">araç,<br>tek platformda.</div>

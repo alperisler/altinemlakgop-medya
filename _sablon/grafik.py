@@ -183,9 +183,18 @@ HERO_CSS = """
 .hero-num{font-weight:900;line-height:.85;letter-spacing:-.03em;color:#F3BD48;
  text-shadow:1px 1px 0 #B5861F,2px 2px 0 #B5861F,3px 3px 0 #B5861F,4px 4px 0 #A87A17,5px 5px 0 #A87A17,6px 6px 0 #A87A17,7px 7px 0 #8F6A1C,8px 8px 0 #8F6A1C,9px 9px 0 #8F6A1C,10px 10px 0 #7A5A16,11px 11px 0 #7A5A16,12px 12px 0 #6B4F13,16px 20px 30px rgba(0,0,0,.6)}
 .hero-num small{font-size:.48em;vertical-align:.5em;margin-right:.04em}
-.hero-title{font-weight:900;line-height:.92;letter-spacing:-.01em;color:#fff}
+.hero-title{font-weight:300;line-height:.92;letter-spacing:0;color:#fff}
+.hero-title span{font-weight:900;letter-spacing:-.01em}
 .hero-title span{background:#F3BD48;color:#000;padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 """
+
+def agirlik(t):
+    """Canaro ince/kalın kontrastı: başlığın son 1-2 kelimesi Black, öncesi Light (h1 ince)."""
+    if "<" in t:
+        return t
+    w = t.split()
+    k = 2 if len(w) >= 3 else 1
+    return " ".join(w[:-k]) + (" " if len(w) > k else "") + "<b>" + " ".join(w[-k:]) + "</b>"
 
 def hero_cover(W, H, logo_src, dots_html, title_html, num_html, sub, sticker_lines, sticker_small, badge_html, down=True, cta="KAYDIRIN →"):
     story = H > 1500
@@ -222,7 +231,7 @@ def insight_slide(page_fn, css, logo_fn, dots_fn, footer_fn, idx, n, y, grup, no
 <div style="position:relative;padding:0 64px;margin-top:70px">
   <span class="tag" style="background:{Y if dark else '#000'};color:{'#000' if dark else Y}">{grup} · {no}/{toplam}</span>
   <div style="font-size:24px;font-weight:800;letter-spacing:.12em;margin-top:34px;color:{acc};opacity:.85">{y['etiket']}</div>
-  <h1 style="font-weight:900;font-size:84px;line-height:1.0;margin-top:14px;max-width:640px;color:{fg}">{y['baslik']}</h1>
+  <h1 style="font-weight:300;font-size:84px;line-height:1.0;margin-top:14px;max-width:640px;color:{fg}">{agirlik(y['baslik'])}</h1>
 </div>
 <div style="position:relative;padding:0 64px;margin-top:60px">
   <div class="{numcls}" style="font-size:{170 if len(y['deger']) <= 7 else 120}px;{numstyle}">{y['deger']}</div>

@@ -143,7 +143,7 @@ T[f"{SLUG}_10_ig-carousel-4x5_2-satis"] = P(1080, 1350, "k", f"""
 {ighead('yatay_siyah-zemin', 9)}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">KONUT SATIŞLARI · {up(S['donem']['ay'])} {S['donem']['yil']}</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">Gaziosmanpaşa'da<br><span style="color:var(--y)">{thou(S['gop']['satis'])} konut</span> satıldı</h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:30px">Gaziosmanpaşa'da<br><span style="color:var(--y)">{thou(S['gop']['satis'])} konut</span> satıldı</h1>
   <p style="font-size:26px;opacity:.7;margin-top:16px">Komşu ilçelerle karşılaştırma · geçen yılın aynı ayına göre değişim</p>
 </div>
 <div style="padding:0 64px;margin-top:44px">{hbars(rows, 952, rh=86, fs=30, lw=270, vw=200)}</div>
@@ -153,7 +153,7 @@ T[f"{SLUG}_10_ig-carousel-4x5_3-fiyat"] = P(1080, 1350, "k", f"""
 {ighead('yatay_siyah-zemin', 10)}
 <div style="padding:0 64px;margin-top:70px">
   <span class="tag" style="background:var(--y);color:#000">KONUT FİYATLARI · TCMB</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">İstanbul'da fiyatlar<br>1 yılda <span style="color:var(--y)">{pct(K['istanbul']['yillik'])}</span> arttı</h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:30px">İstanbul'da fiyatlar<br>1 yılda <span style="color:var(--y)">{pct(K['istanbul']['yillik'])}</span> arttı</h1>
   <p style="font-size:26px;opacity:.7;margin-top:16px">Konut fiyatları · geçen yılın aynı ayına göre % artış</p>
 </div>
 <div style="margin-top:auto;padding:0 34px 80px">{lines([ab(x["ay"]) for x in H], [("İstanbul", [x["ist"] for x in H], Y), ("Türkiye", [x["tr"] for x in H], "#fff")], 1012, 600, fs=26)}</div>""")
@@ -162,7 +162,7 @@ T[f"{SLUG}_10_ig-carousel-4x5_4-kira"] = P(1080, 1350, "y", f"""
 {ighead('yatay_sari-zemin', 5, dark=False)}
 <div style="padding:0 64px;margin-top:60px">
   <span class="tag" style="background:#000;color:var(--y)">İLAN PİYASASI · {up(G['donem'])}</span>
-  <h1 style="font-weight:900;font-size:76px;line-height:1.02;margin-top:30px">Gaziosmanpaşa'da<br>kira ve getiri</h1>
+  <h1 style="font-weight:300;font-size:76px;line-height:1.02;margin-top:30px">Gaziosmanpaşa'da<br><b>kira ve getiri</b></h1>
 </div>
 <div style="padding:0 64px;margin-top:44px;display:grid;grid-template-columns:1fr 1fr;gap:22px">
   {bigcard('home', 'SATILIK İLAN ORTALAMASI', mtl(G['satilik_ort']), pct(G['satilik_degisim'],1,True) + ' geçen aya göre')}
@@ -178,7 +178,7 @@ T[f"{SLUG}_10_ig-carousel-4x5_5-kapanis"] = P(1080, 1350, "y", f"""
 <img src="{PHOTO}" style="position:absolute;right:-30px;bottom:0;height:760px">
 {ighead('yatay_sari-zemin', 11, dark=False)}
 <div style="position:relative;padding:0 64px;margin-top:110px;max-width:640px">
-  <h1 style="font-weight:900;font-size:88px;line-height:1.0">Evinizin bugünkü değerini konuşalım.</h1>
+  <h1 style="font-weight:300;font-size:88px;line-height:1.0">Evinizin bugünkü <b>değerini konuşalım.</b></h1>
   <p style="font-weight:500;font-size:32px;line-height:1.35;margin-top:34px">Gaziosmanpaşa'da satış ve kira kararlarınızı güncel verilerle birlikte verelim.</p>
   <div style="margin-top:48px;background:#000;color:var(--y);font-weight:900;font-size:58px;padding:22px 30px;border-radius:10px;display:inline-block">{PHONE}</div>
 </div>
@@ -200,7 +200,7 @@ T[f"{SLUG}_11_ig-story-9x16_2-ozet"] = P(1080, 1920, "y", f"""
 <div style="padding:150px 80px 0"><img src="{logo('yatay_sari-zemin')}" style="height:120px;margin-left:-14px"></div>
 <div style="padding:0 80px;margin-top:80px">
   <span class="tag" style="background:#000;color:var(--y);font-size:28px">3 RAKAMDA {up(AY)}</span>
-  <h1 style="font-weight:900;font-size:96px;line-height:1.0;margin-top:36px">Gaziosmanpaşa'da<br>bu ay</h1>
+  <h1 style="font-weight:300;font-size:96px;line-height:1.0;margin-top:36px">Gaziosmanpaşa'da<br><b>bu ay</b></h1>
   <div style="display:flex;flex-direction:column;gap:26px;margin-top:60px">
     {bigcard('home', 'KONUT SATIŞI · ' + up(S['donem']['ay']), thou(S['gop']['satis']) + ' adet', pct(S['gop']['yillik_degisim'],1,True) + ' yıllık', dark=True)}
     {bigcard('key', 'KİRALIK İLAN ORTALAMASI', thou(G['kiralik_ort']) + ' TL', pct(G['kiralik_degisim'],1,True) + ' geçen aya göre')}
@@ -222,7 +222,7 @@ T[f"{SLUG}_10_ig-carousel-4x5_1b-yorumlar"] = P(1080, 1350, "y", f"""
 {ighead('yatay_sari-zemin', 1, dark=False)}
 <div style="padding:0 64px;margin-top:50px">
   <span class="tag" style="background:#000;color:var(--y)">BU AYIN YORUMLARI</span>
-  <h1 style="font-weight:900;font-size:68px;line-height:1.02;margin-top:24px">Bu ay öne çıkan 4 konu</h1>
+  <h1 style="font-weight:300;font-size:68px;line-height:1.02;margin-top:24px">Bu ay öne çıkan <b>4 konu</b></h1>
 </div>
 <div style="padding:0 64px;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
   {''.join(yorum_card(y, i in (1, 2)) for i, y in enumerate(YR))}
@@ -242,7 +242,7 @@ T[f"{SLUG}_11_ig-story-9x16_2-ozet"] = P(1080, 1920, "y", f"""
 <div style="padding:150px 80px 0"><img src="{logo('yatay_sari-zemin')}" style="height:120px;margin-left:-14px"></div>
 <div style="padding:0 80px;margin-top:60px">
   <span class="tag" style="background:#000;color:var(--y);font-size:28px">BU AYIN YORUMLARI</span>
-  <h1 style="font-weight:900;font-size:90px;line-height:1.0;margin-top:30px">Gaziosmanpaşa'da<br>bu ay</h1>
+  <h1 style="font-weight:300;font-size:90px;line-height:1.0;margin-top:30px">Gaziosmanpaşa'da<br><b>bu ay</b></h1>
   <div style="display:flex;flex-direction:column;gap:22px;margin-top:44px">
     {''.join(yorum_card(y, i % 2 == 0) for i, y in enumerate(YR))}
   </div>
@@ -255,7 +255,7 @@ if GY:
 {ighead('yatay_siyah-zemin', 2)}
 <div style="padding:0 64px;margin-top:50px">
   <span class="tag" style="background:var(--y);color:#000">GENEL PİYASA YORUMU</span>
-  <h1 style="font-weight:900;font-size:68px;line-height:1.02;margin-top:24px">İstanbul ve Türkiye'de<br><span style="color:var(--y)">neler değişiyor?</span></h1>
+  <h1 style="font-weight:300;font-size:68px;line-height:1.02;margin-top:24px">İstanbul ve Türkiye'de<br><span style="color:var(--y)">neler değişiyor?</span></h1>
 </div>
 <div style="padding:0 64px;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:20px">
   {''.join(yorum_card(y, i in (0, 3)) for i, y in enumerate(GY))}
@@ -285,7 +285,7 @@ def tespit_slide(idx, y, grup, no, toplam, dark):
 <div style="position:relative;padding:0 64px;margin-top:70px">
   <span class="tag" style="background:{Y if dark else '#000'};color:{'#000' if dark else Y}">{grup} · {no}/{toplam}</span>
   <div style="font-size:24px;font-weight:800;letter-spacing:.12em;margin-top:34px;color:{acc};opacity:.85">{y['etiket']}</div>
-  <h1 style="font-weight:900;font-size:84px;line-height:1.0;margin-top:14px;max-width:640px;color:{fg}">{y['baslik']}</h1>
+  <h1 style="font-weight:300;font-size:84px;line-height:1.0;margin-top:14px;max-width:640px;color:{fg}">{agirlik(y['baslik'])}</h1>
 </div>
 <div style="position:relative;padding:0 64px;margin-top:60px">
   <div class="{numcls}" style="font-size:{170 if len(y['deger']) <= 7 else 120}px;{numstyle}">{y['deger']}</div>
