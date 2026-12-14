@@ -135,28 +135,6 @@
    "link": "altinemlakgop.com/tr/ilan/kiralik/ticari/ist/gop/no-487539"
   },
   {
-   "no": "487359",
-   "durum": "Kiralık",
-   "tur": "Residence",
-   "baslik": "Haliç Panorama 2+1",
-   "mahalle": "Sarıgöl",
-   "ilce": "Gaziosmanpaşa",
-   "fiyat": 46000,
-   "oda": "2+1",
-   "brut": 114,
-   "net": 85,
-   "kat": "6",
-   "eids": true,
-   "kiracili": false,
-   "kira_ay": null,
-   "kira_tahmini": false,
-   "foto": "20eae033-9e9d-410f-a35c-2a52f782133f.jpg",
-   "danisman": "Alper İşler",
-   "danisman_foto": "9e76cfd3-6483-4b71-a9d3-c2d388a25c48_av.jpg",
-   "url": "https://www.altinemlakgop.com/tr/ilan/kiralik/residence/istanbul/gaziosmanpasa/rahat-yasam-alani-halic-panoramada-21-114m2-kiralik-daire-487359",
-   "link": "altinemlakgop.com/tr/ilan/kiralik/konut/ist/gop/no-487359"
-  },
-  {
    "no": "487198",
    "durum": "Satılık",
    "tur": "Daire",
@@ -662,5 +640,12 @@
    "url": "https://www.altinemlakgop.com/tr/ilan/satilik/daire/istanbul/gaziosmanpasa/gaziosmanpasa-tokide-satilik-109m2-6kat-cift-balkonlu-daire-351873",
    "link": "altinemlakgop.com/tr/ilan/satilik/konut/ist/gop/no-351873"
   }
- ]
+ ],
+ "kapak": {
+  "Kiralık": [
+   "485476",
+   "483484",
+   "472523"
+  ]
+ }
 }
