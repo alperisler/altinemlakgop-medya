@@ -41,7 +41,7 @@ T = {}
 T[f"{SLUG}_01_dikey-4x5"] = P(1080, 1350, "y", f"""
 {head('yatay_sari-zemin', tag='KONUT SATIŞLARI', h=118, ml=-14)}
 <div style="padding:0 64px;margin-top:56px">
-  <h1 style="font-weight:300;font-size:66px;line-height:1.02">{AY} {YIL}'de Türkiye'de<br><b>satılan konut</b></h1>
+  <h1 style="font-weight:300;font-size:66px;line-height:1.02">{AY} {YIL}'da Türkiye'de<br><b>satılan konut</b></h1>
   <div class="big" style="font-size:210px;margin-top:20px">{thou(TR['satis'])}</div>
   <div style="margin-top:22px">{badge(TR['yillik_degisim'], 'geçen yılın aynı ayına göre', '#000', Y, 28)}</div>
 </div>
@@ -95,7 +95,7 @@ pages[f"{b+1:02d}-dagilim"] = P(1080, 1350, "w", f"""
 <div style="margin:56px 64px 0;background:var(--y);border-radius:20px;padding:30px 34px;display:flex;align-items:center;gap:28px">
   <div style="flex:none;width:96px;height:96px;background:#000;border-radius:20px;display:flex;align-items:center;justify-content:center">{icon('bank', Y, 58)}</div>
   <div><div style="font-size:24px;font-weight:800;letter-spacing:.08em">KREDİYLE ALINAN KONUT</div>
-  <div style="font-size:50px;font-weight:900">{thou(TR['ipotekli'])} <span style="font-size:30px;font-weight:600">· satışların %{num(kred)}'i</span></div></div>
+  <div style="font-size:50px;font-weight:900">{thou(TR['ipotekli'])} <span style="font-size:30px;font-weight:600">· toplamın %{num(kred)} kadarı</span></div></div>
 </div>
 {footer('fk', 110, addr=False)}""")
 
@@ -128,17 +128,20 @@ T[f"{SLUG}_03_story-9x16_1-ozet"] = P(1080, 1920, "k", f"""
 <div style="padding:150px 80px 0"><img src="{logo('yatay_siyah-zemin')}" style="height:120px;margin-left:-12px"></div>
 <div style="padding:0 80px;margin-top:80px">
   <span class="tag" style="background:var(--y);color:#000">TÜİK · KONUT SATIŞLARI</span>
-  <h1 style="font-weight:300;font-size:92px;line-height:1.0;margin-top:40px">{AY} {YIL}'de<br><b>satılan konut</b></h1>
+  <h1 style="font-weight:300;font-size:92px;line-height:1.0;margin-top:40px">{AY} {YIL}'da<br><b>satılan konut</b></h1>
   <div class="big" style="font-size:220px;color:var(--y);margin-top:30px">{thou(TR['satis'])}</div>
   <div style="margin-top:26px">{badge(TR['yillik_degisim'], 'geçen yıla göre', Y, '#000', 32)}</div>
 </div>
 <div style="padding:0 34px;margin-top:70px">{bars3(G3, 1012, 560, fs=27)}</div>
 <div style="margin-top:auto;height:200px;background:var(--y);color:#000;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:40px">Detaylar yeni gönderimizde →</div>""")
 
+def ydeg(v):
+    return f"{pct(abs(v))} {'arttı' if v > 0 else 'azaldı'}"
+
 CAPTION = f"""{AY} {YIL} konut satış istatistikleri açıklandı 🏠
-Türkiye genelinde {thou(TR['satis'])} konut satıldı; geçen yılın aynı ayına göre {pct(TR['yillik_degisim'],1,True)}, bir önceki aya göre {pct(mchg,1,True)}.
-Sıfır (ilk el) konut satışları {pct(TR['ilk_el_yillik'],1,True)}, ikinci el satışlar {pct(TR['ikinci_el_yillik'],1,True)}. Krediyle yapılan satışlar {AY} ayında {pct(TR['ipotekli_yillik'],1,True)} olsa da Ocak–{AY} döneminde {pct(YB['ipotekli_degisim'])} artıda.
-Yılbaşından bu yana {thou(YB['toplam'])} konut satıldı ({pct(YB['toplam_degisim'],1,True)}).
+Türkiye genelinde {thou(TR['satis'])} konut satıldı. Satışlar geçen yılın aynı ayına göre {ydeg(TR['yillik_degisim'])}, geçen aya göre {ydeg(mchg)}.
+Geçen yılın aynı ayına göre sıfır konut satışı {ydeg(TR['ilk_el_yillik'])}, ikinci el satış {ydeg(TR['ikinci_el_yillik'])}, krediyle alınan konut {ydeg(TR['ipotekli_yillik'])}.
+Yılbaşından beri {thou(YB['toplam'])} konut satıldı; bu, geçen yılın aynı dönemine göre {pct(abs(YB['toplam_degisim']))} daha {'fazla' if YB['toplam_degisim'] > 0 else 'az'}.
 Evinizin bugünkü piyasa değerini öğrenmek için bizi arayın.
 ☎ {PHONE}
 Kaynak: TÜİK Konut ve İş Yeri Satış İstatistikleri, {AY} {YIL}

@@ -1,39 +1,86 @@
 {
-  "_aciklama": "Türkiye odaklı konut satış serisi (İstanbul/GOP verisi olmadan). Kaynak: TÜİK bülteni haberleri (AA/Sabah, Kocaeli Kent, hisse.net).",
-  "donem": {"ay": "Ekim", "yil": 2026},
-  "aciklama_tarihi": "17 Kasım 2026",
+  "_aciklama": "Türkiye odaklı konut satış serisi (İstanbul/GOP verisi olmadan). Kaynak: TÜİK bülteni haberleri (Kocaeli Kent, A Haber, BHA, Türkinform, İstanbul Ticaret).",
+  "donem": {
+    "ay": "Kasım",
+    "yil": 2026
+  },
+  "aciklama_tarihi": "17 Aralık 2026",
   "turkiye": {
-    "satis": 131072, "onceki_ay": 142390, "yillik_degisim": -23.3,
-    "ilk_el": 50105, "ikinci_el": 80967, "ipotekli": 23286, "gecen_yil": 170955,
-    "ilk_el_onceki_ay": 51519, "ikinci_el_onceki_ay": 90871,
-    "ilk_el_gecen_yil": 57675, "ikinci_el_gecen_yil": 113280,
-    "ilk_el_yillik": -13.1, "ikinci_el_yillik": -28.5, "ipotekli_yillik": -5.7,
-    "yabanci": 2259, "yabanci_yillik": 0.9
+    "satis": 130167,
+    "onceki_ay": 131072,
+    "yillik_degisim": -11.4,
+    "ilk_el": 48716,
+    "ikinci_el": 81451,
+    "ipotekli": 23454,
+    "gecen_yil": 146989,
+    "ilk_el_onceki_ay": 50105,
+    "ikinci_el_onceki_ay": 80967,
+    "ilk_el_gecen_yil": 49174,
+    "ikinci_el_gecen_yil": 97815,
+    "ilk_el_yillik": -0.9,
+    "ikinci_el_yillik": -16.7,
+    "ipotekli_yillik": 4.1,
+    "yabanci": 2000,
+    "yabanci_yillik": -2.2
   },
   "ybb": {
-    "toplam": 1223991, "toplam_degisim": -9.2,
-    "ilk_el": 410018, "ilk_el_degisim": -2.4,
-    "ikinci_el": 813973, "ikinci_el_degisim": -12.3,
-    "ipotekli": 235496, "ipotekli_degisim": 20.8
+    "toplam": 1354158,
+    "toplam_degisim": -9.4,
+    "ilk_el": 458734,
+    "ilk_el_degisim": -2.2,
+    "ikinci_el": 895424,
+    "ikinci_el_degisim": -12.7,
+    "ipotekli": 258950,
+    "ipotekli_degisim": 19.1
   },
   "yorumlar": [
-    {"ikon": "trend", "etiket": "TÜRKİYE · AYLIK", "baslik": "Eylül zirvesinden geri çekilme",
-     "deger": "−%7,9", "aciklama": "Eylül 142.390 → Ekim 131.072 konut",
-     "yorum": "Eylülde yılın en yüksek satışı görülmüştü; ekimde işlem sayısı yeniden geriledi."},
-    {"ikon": "trend", "etiket": "TÜRKİYE · YILLIK", "baslik": "Geçen yılın belirgin gerisinde",
-     "deger": "−%23,3", "aciklama": "Ekim 2025: 170.955 konut",
-     "yorum": "Yıllık düşüş eylüldeki %9,3'ten %23,3'e çıktı. Geçen ekimin yüksek bazı farkı büyütüyor."},
-    {"ikon": "home", "etiket": "İLK EL vs İKİNCİ EL", "baslik": "İkinci el daha sert düştü",
-     "deger": "−%13/−%28,5", "aciklama": "Ekim, yıllık · ilk el 50.105, ikinci el 80.967",
-     "yorum": "Yeni konut daha dirençli. Toplam kaybın büyük kısmı ikinci el satışlardan geliyor."},
-    {"ikon": "bank", "etiket": "KREDİLİ SATIŞ", "baslik": "Kredili satış yıl genelinde artıda",
-     "deger": "+%20,8", "aciklama": "Ocak-Ekim 235.496 · Ekim'de −%5,7, payı %17,8",
-     "yorum": "Ekimde kredili satış da azaldı ama toplamdan çok daha az. Krediye erişen alıcı piyasada kalıyor."},
-    {"ikon": "pct", "etiket": "YABANCIYA SATIŞ", "baslik": "Yabancı talebi yatay seyretti",
-     "deger": "2.259", "aciklama": "Ekim, yıllık +%0,9 · toplam içindeki payı %1,7",
-     "yorum": "Yabancıya satış geçen yılın seviyesinde. Payı küçük; piyasanın yönünü yerli alıcı belirliyor."},
-    {"ikon": "cal", "etiket": "OCAK–EKİM 2026", "baslik": "On ayda 1,22 milyon konut",
-     "deger": "−%9,2", "aciklama": "Yılbaşından bu yana 1.223.991 konut satıldı",
-     "yorum": "Yıl geneline bakınca kayıp %9,2. Ekimdeki %23'lük düşüş yıllık tablodan çok daha sert."}
+    {
+      "ikon": "trend",
+      "etiket": "TÜRKİYE · GEÇEN AYA GÖRE",
+      "baslik": "Satışlar neredeyse aynı kaldı",
+      "deger": "−%0,7",
+      "aciklama": "Ekim 131.072 → Kasım 130.167 konut",
+      "yorum": "Ekimdeki düşüşten sonra satışlar kasımda yerinde saydı. Alıcı için de satıcı için de ani bir değişim yok."
+    },
+    {
+      "ikon": "trend",
+      "etiket": "TÜRKİYE · GEÇEN YILA GÖRE",
+      "baslik": "Geçen kasımın gerisinde",
+      "deger": "−%11,4",
+      "aciklama": "Kasım 2025: 146.989 → Kasım 2026: 130.167 konut",
+      "yorum": "Geçen yıla göre daha az ev satılıyor. Evini satacaklar için doğru fiyatla başlamak daha da önemli."
+    },
+    {
+      "ikon": "home",
+      "etiket": "SIFIR KONUT · İKİNCİ EL",
+      "baslik": "Düşüş ikinci el evlerde",
+      "deger": "−%0,9/−%16,7",
+      "aciklama": "Geçen yılın kasımına göre · sıfır 48.716, ikinci el 81.451",
+      "yorum": "Sıfır konut satışı geçen yılla neredeyse aynı. İkinci el ev alacakların pazarlık şansı daha yüksek olabilir."
+    },
+    {
+      "ikon": "bank",
+      "etiket": "KREDİYLE ALINAN KONUT",
+      "baslik": "Krediyle alım arttı",
+      "deger": "+%4,1",
+      "aciklama": "Kasım 2025: 22.523 → Kasım 2026: 23.454 konut",
+      "yorum": "Toplam satış azalırken krediyle ev alan arttı. Evinizin krediye uygun olması daha çok alıcıya ulaşmanızı sağlar."
+    },
+    {
+      "ikon": "pct",
+      "etiket": "YABANCIYA SATIŞ",
+      "baslik": "Yabancıya satış biraz azaldı",
+      "deger": "2.000",
+      "aciklama": "Geçen yılın kasımına göre −%2,2",
+      "yorum": "Satılan her 100 evden yaklaşık 2'sini yabancılar aldı. Piyasanın yönünü yerli alıcı belirliyor."
+    },
+    {
+      "ikon": "cal",
+      "etiket": "YILBAŞINDAN BERİ",
+      "baslik": "11 ayda 1,35 milyon konut",
+      "deger": "−%9,4",
+      "aciklama": "Ocak–Kasım 1.354.158 konut · geçen yılın aynı aylarına göre",
+      "yorum": "Yılın tamamında da satışlar geçen yılın gerisinde. Krediyle alınan konut ise aynı dönemde %19,1 arttı."
+    }
   ]
 }
