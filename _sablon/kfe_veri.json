@@ -1,1 +1,129 @@
-{"_aciklama": "Her ay TCMB Konut Fiyat Endeksi açıklanınca güncellenir. Kaynak: İşlerOS get_real_estate_market_analysis(category='Konut Fiyatları') ve (category='Kira') — seriler: tcmb-kfe-tr, tcmb-kfe-istanbul, tcmb-kfe-real-tr, tcmb-kfe-new-tr, tcmb-kfe-existing-tr, tcmb-housing-unit-price-istanbul (çeyreklik), tcmb-new-tenant-rent-istanbul (çeyreklik). 'gecmis' listesinin sonuna yeni ayı ekle (yıllık % değerleri). NOT (Ekim 2026): İşlerOS yanıt vermediği için Ekim verisi TCMB açıklaması/haber kaynaklarından girildi; yeni/ikinci el kırılımı bulunamadı (null).", "donem": {"ay": "Ekim", "yil": 2026}, "aciklama_tarihi": "17 Kasım 2026", "turkiye": {"endeks": 240.9, "aylik": 0.7, "yillik": 21.1, "reel_yillik": -6.6}, "istanbul": {"endeks": 233.1, "aylik": 1.1, "yillik": 24.8}, "yeni_konut_yillik": 21.6, "ikinci_el_yillik": 21.01, "istanbul_birim": {"donem": "Temmuz–Eylül 2026", "fiyat_m2": 90843.5, "fiyat_yillik": 32.19, "kira_m2": 475.2, "kira_yillik": 42.03}, "gecmis": [{"ay": "Mayıs", "yil": 2026, "tr": 24.5, "ist": 25.4, "reel": -6.1}, {"ay": "Haziran", "yil": 2026, "tr": 24.5, "ist": 25.3, "reel": -5.8}, {"ay": "Temmuz", "yil": 2026, "tr": 25.0, "ist": 27.7, "reel": -5.1}, {"ay": "Ağustos", "yil": 2026, "tr": 23.0, "ist": 26.3, "reel": -6.5}, {"ay": "Eylül", "yil": 2026, "tr": 22.34, "ist": 26.79, "reel": -5.69}, {"ay": "Ekim", "yil": 2026, "tr": 21.1, "ist": 24.8, "reel": -6.6}], "yorumlar": [{"ikon": "trend", "etiket": "TÜRKİYE · YILLIK", "baslik": "Yıllık artış yavaşlıyor", "deger": "%21,1", "aciklama": "Temmuz %25,0 → Eylül %22,3 → Ekim %21,1", "yorum": "Yıllık artış üç aydır üst üste geriliyor. Fiyatlar hâlâ artıyor ama tempo belirgin şekilde düştü."}, {"ikon": "pin", "etiket": "İSTANBUL vs TÜRKİYE", "baslik": "İstanbul farkı koruyor", "deger": "+3,7 puan", "aciklama": "İstanbul %24,8 · Türkiye %21,1 (yıllık, Ekim)", "yorum": "İstanbul yine bölgeler arasında en yüksek yıllık artışı gösterdi; büyükşehir talebi fiyatı destekliyor."}, {"ikon": "pct", "etiket": "REEL DEĞİŞİM", "baslik": "Reel kayıp derinleşti", "deger": "−%6,6", "aciklama": "Enflasyondan arındırılmış yıllık değişim · Eylül −%5,7", "yorum": "Enflasyona göre konut bir ay öncesinden daha ucuz. Uzun vadeli düşünen alıcı için bu tablo dikkate değer."}, {"ikon": "bank", "etiket": "BÜYÜKŞEHİRLER", "baslik": "Üç büyükşehirde ayrışma", "deger": "24,8/22,7/17,9", "aciklama": "Yıllık % · İstanbul / Ankara / İzmir · Ekim", "yorum": "Üç büyük şehir aynı hızda gitmiyor; İstanbul ile İzmir arasındaki fark yaklaşık 7 puan."}, {"ikon": "trendup", "etiket": "AYLIK", "baslik": "İstanbul'da aylık tempo yüksek", "deger": "%1,1 / %0,7", "aciklama": "Ekim aylık değişim · İstanbul / Türkiye", "yorum": "İstanbul'da aylık artış Türkiye ortalamasının yaklaşık 1,6 katı; büyükşehir lehine fark sürüyor."}, {"ikon": "key", "etiket": "KİRA vs FİYAT", "baslik": "Kira, fiyattan hızlı artıyor", "deger": "%31 / %24,8", "aciklama": "İstanbul yeni kiracı kirası / konut fiyatı, yıllık · Ekim", "yorum": "Kiralar fiyatlardan hızlı artınca kira ile geri dönüş süresi kısalıyor; kiralık yatırım öne çıkıyor."}]}
+{
+ "_aciklama": "Her ay TCMB Konut Fiyat Endeksi açıklanınca güncellenir. Kaynak: İşlerOS get_real_estate_market_analysis(category='Konut Fiyatları') ve (category='Kira') — seriler: tcmb-kfe-tr, tcmb-kfe-istanbul, tcmb-kfe-real-tr, tcmb-kfe-new-tr, tcmb-kfe-existing-tr, tcmb-housing-unit-price-istanbul (çeyreklik), tcmb-new-tenant-rent-istanbul (çeyreklik). 'gecmis' listesinin sonuna yeni ayı ekle (yıllık % değerleri). NOT (Kasım 2026): Veri İşlerOS'tan; Türkiye ve İstanbul yıllık değişimi Bloomberg HT / Memurlar (AA) ile doğrulandı. Ekim satırı TCMB revize değerleriyle güncellendi.",
+ "donem": {
+  "ay": "Kasım",
+  "yil": 2026
+ },
+ "aciklama_tarihi": "16 Aralık 2026",
+ "turkiye": {
+  "endeks": 243.92,
+  "aylik": 1.34,
+  "yillik": 19.55,
+  "reel_yillik": -8.1
+ },
+ "istanbul": {
+  "endeks": 237.72,
+  "aylik": 2.03,
+  "yillik": 24.3
+ },
+ "yeni_konut_yillik": 19.86,
+ "ikinci_el_yillik": 19.86,
+ "istanbul_birim": {
+  "donem": "Temmuz–Eylül 2026",
+  "fiyat_m2": 90739.7,
+  "fiyat_yillik": 32.04,
+  "kira_m2": 475.23,
+  "kira_yillik": 42.04
+ },
+ "gecmis": [
+  {
+   "ay": "Mayıs",
+   "yil": 2026,
+   "tr": 24.5,
+   "ist": 25.4,
+   "reel": -6.1
+  },
+  {
+   "ay": "Haziran",
+   "yil": 2026,
+   "tr": 24.5,
+   "ist": 25.3,
+   "reel": -5.8
+  },
+  {
+   "ay": "Temmuz",
+   "yil": 2026,
+   "tr": 25.0,
+   "ist": 27.7,
+   "reel": -5.1
+  },
+  {
+   "ay": "Ağustos",
+   "yil": 2026,
+   "tr": 23.0,
+   "ist": 26.3,
+   "reel": -6.5
+  },
+  {
+   "ay": "Eylül",
+   "yil": 2026,
+   "tr": 22.34,
+   "ist": 26.79,
+   "reel": -5.69
+  },
+  {
+   "ay": "Ekim",
+   "yil": 2026,
+   "tr": 21.03,
+   "ist": 24.8,
+   "reel": -6.73
+  },
+  {
+   "ay": "Kasım",
+   "yil": 2026,
+   "tr": 19.55,
+   "ist": 24.3,
+   "reel": -8.1
+  }
+ ],
+ "yorumlar": [
+  {
+   "ikon": "trend",
+   "etiket": "TÜRKİYE · 1 YILDA",
+   "baslik": "Artış hızı yavaşlıyor",
+   "deger": "%19,6",
+   "aciklama": "Geçen yıla göre · Eylül %22,3 → Ekim %21,0 → Kasım %19,6",
+   "yorum": "Fiyatlar hâlâ artıyor ama artış hızı dört aydır düşüyor. Ev alacaklar için fiyatlar eskisi kadar hızlı kaçmıyor."
+  },
+  {
+   "ikon": "pin",
+   "etiket": "İSTANBUL · TÜRKİYE",
+   "baslik": "İstanbul yine önde",
+   "deger": "%24,3 · %19,6",
+   "aciklama": "1 yılda artış · İstanbul %24,3 · Türkiye %19,6 · Kasım",
+   "yorum": "İstanbul'da fiyatlar ülke ortalamasından hızlı artıyor. İstanbul'da ev sahibiyseniz eviniz değer kazanmayı sürdürüyor."
+  },
+  {
+   "ikon": "pct",
+   "etiket": "ENFLASYON DÜŞÜLÜNCE",
+   "baslik": "Gerçek değerde düşüş sürüyor",
+   "deger": "−%8,1",
+   "aciklama": "1 yıldaki gerçek değişim · Ekim'de −%6,7 idi",
+   "yorum": "Fiyatlar artsa da enflasyonun gerisinde kaldı. Yani konut, gerçek değeriyle 1 yıl öncesine göre daha ucuz."
+  },
+  {
+   "ikon": "home",
+   "etiket": "SIFIR · İKİNCİ EL",
+   "baslik": "İkisi de aynı hızda",
+   "deger": "%19,9",
+   "aciklama": "1 yılda artış · sıfır %19,9 · ikinci el %19,9 · Kasım",
+   "yorum": "Sıfır ve ikinci el konutta 1 yıllık artış aynı. Son 1 ayda ikinci el (%1,7) sıfırdan (%1,1) biraz hızlı arttı."
+  },
+  {
+   "ikon": "trendup",
+   "etiket": "SON 1 AYDA",
+   "baslik": "İstanbul'da aylık artış hızlandı",
+   "deger": "%2,0 · %1,3",
+   "aciklama": "Geçen aya göre · İstanbul %2,0 · Türkiye %1,3 · Kasım",
+   "yorum": "İstanbul'da fiyatlar bir ayda %2 arttı; Ekim'de bu oran %1,1'di. Satacaksanız fiyatı güncel verilere göre belirleyin."
+  },
+  {
+   "ikon": "key",
+   "etiket": "KİRA · FİYAT",
+   "baslik": "Ev kendini 16 yılda öder",
+   "deger": "≈ 15,9 yıl",
+   "aciklama": "İstanbul · Temmuz–Eylül 2026 · kira 1 yılda %42 · fiyat %32",
+   "yorum": "Kiralar fiyatlardan hızlı arttığı için ev kendini kirayla daha kısa sürede ödüyor. Kiraya vermek için alanlara iyi haber."
+  }
+ ]
+}
