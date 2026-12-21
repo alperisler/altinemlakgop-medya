@@ -252,6 +252,7 @@ def aciklama(lst, durum):
         if eski: kc += f" · 🔻 FİYAT DÜŞTÜ (önceki {tl(eski)} ₺)"
         if yeni(p): kc = " · 🆕 YENİ" + kc
         url = p.get("url") or ("https://www." + p["link"])
+        if p.get("link_yok"): url = f"ℹ️ Bilgi için: {PHONE}"  # ilan sayfası sitede kapalı
         satir.append(f"{i:02d}) {p['baslik']} · {f}{kc}{ek}\n{url}")
     tam = bas + "\n\n".join(satir) + son
     if u16(tam) <= LIM:
