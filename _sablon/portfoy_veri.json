@@ -1,6 +1,18 @@
 {
- "bulten_tarihi": "14 Aralık 2026",
- "hafta": "14–20 Aralık 2026",
+ "bulten_tarihi": "21 Aralık 2026",
+ "hafta": "21–27 Aralık 2026",
+ "kapak": {
+  "Satılık": [
+   "486222",
+   "417795",
+   "462546"
+  ],
+  "Kiralık": [
+   "488422",
+   "429410",
+   "483481"
+  ]
+ },
  "portfoyler": [
   {
    "no": "489232",
@@ -177,28 +189,6 @@
    "danisman_foto": "5e37dcfe-f8a9-43b5-920c-096da475b78d_av.jpg",
    "url": "https://www.altinemlakgop.com/tr/ilan/satilik/daire/istanbul/gaziosmanpasa/altin-emlak-toki-7a-projesi-21-manzarali-daire-117m2-486222",
    "link": "altinemlakgop.com/tr/ilan/satilik/konut/ist/gop/no-486222"
-  },
-  {
-   "no": "485476",
-   "durum": "Kiralık",
-   "tur": "Daire",
-   "baslik": "TOKİ Sarıgöl 12C 2+1",
-   "mahalle": "Sarıgöl",
-   "ilce": "Gaziosmanpaşa",
-   "fiyat": 45000,
-   "oda": "2+1",
-   "brut": 100,
-   "net": 75,
-   "kat": "9",
-   "eids": true,
-   "kiracili": false,
-   "kira_ay": null,
-   "kira_tahmini": false,
-   "foto": "650bc8ee-4045-4b16-a51c-6dcc583a13d7.jpg",
-   "danisman": "Samet Karakuş",
-   "danisman_foto": "5e37dcfe-f8a9-43b5-920c-096da475b78d_av.jpg",
-   "url": "https://www.altinemlakgop.com/tr/ilan/kiralik/daire/istanbul/gaziosmanpasa/altin-emlaktan-toki-sarigol-12cde-kiralik-21-7-kat-76m-485476",
-   "link": "altinemlakgop.com/tr/ilan/kiralik/konut/ist/gop/no-485476"
   },
   {
    "no": "484345",
@@ -465,28 +455,6 @@
    "link": "altinemlakgop.com/tr/ilan/satilik/konut/ist/gop/no-462546"
   },
   {
-   "no": "457835",
-   "durum": "Satılık",
-   "tur": "Daire",
-   "baslik": "Kamer Sokak 3+1 Dubleks",
-   "mahalle": "Bağlarbaşı",
-   "ilce": "Gaziosmanpaşa",
-   "fiyat": 8000000,
-   "oda": "3+1",
-   "brut": 140,
-   "net": 120,
-   "kat": "3",
-   "eids": true,
-   "kiracili": false,
-   "kira_ay": null,
-   "kira_tahmini": false,
-   "foto": "f9ff0830-a23b-4320-a49f-04c4806c5b28.jpg",
-   "danisman": "Alper İşler",
-   "danisman_foto": "9e76cfd3-6483-4b71-a9d3-c2d388a25c48_av.jpg",
-   "url": "https://www.altinemlakgop.com/tr/ilan/satilik/daire/istanbul/gaziosmanpasa/merkeze-yakin-kamer-sokakta-satilik-140m2-31-dubleks-457835",
-   "link": "altinemlakgop.com/tr/ilan/satilik/konut/ist/gop/no-457835"
-  },
-  {
    "no": "451442",
    "durum": "Kiralık",
    "tur": "Ofis",
@@ -640,12 +608,5 @@
    "url": "https://www.altinemlakgop.com/tr/ilan/satilik/daire/istanbul/gaziosmanpasa/gaziosmanpasa-tokide-satilik-109m2-6kat-cift-balkonlu-daire-351873",
    "link": "altinemlakgop.com/tr/ilan/satilik/konut/ist/gop/no-351873"
   }
- ],
- "kapak": {
-  "Kiralık": [
-   "485476",
-   "483484",
-   "472523"
-  ]
- }
+ ]
 }

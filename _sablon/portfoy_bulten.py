@@ -61,6 +61,10 @@ def dusus(p):
     eski = p.get("onceki_fiyat") or ONCEKI.get((str(p["no"]), p["durum"]))
     return eski if eski and p["fiyat"] < eski else None
 
+def buyuk(t):
+    """Türkçe büyük harf (Kiralık -> KİRALIK)."""
+    return t.replace("i", "İ").replace("ı", "I").upper()
+
 def tl(v):
     return f"{int(v):,}".replace(",", ".")
 
@@ -144,7 +148,7 @@ def sayfa(p, i, n, renk):
 
     return page(1080, 1350, "k", f"""
 <img class="ph" src="{foto(p)}"><div class="shade"></div>
-<div class="top"><span class="pill" style="{pill_bg}">{p['durum'].upper()}</span><span class="cnt">{i:02d} / {n:02d}</span></div>
+<div class="top"><span class="pill" style="{pill_bg}">{buyuk(p['durum'])}</span><span class="cnt">{i:02d} / {n:02d}</span></div>
 {dus_html}<div class="price"><b>{fiyat}</b>{ek}</div>{yld}
 <div class="panel">
   <div class="ttl">{p['baslik']}</div>
@@ -212,7 +216,7 @@ def kapak(lst, durum):
     return page(1080, 1350, "", f"""
 <div class="bgp" style="background:{bg}"></div>
 <svg viewBox="0 0 1080 1350" style="position:absolute;inset:0;width:1080px;height:1350px">{rays}</svg>
-<div class="mast" style="color:{fg}"><img src="{logo(lg)}" style="height:84px"><span class="issue">{V['hafta'].upper()}</span></div>
+<div class="mast" style="color:{fg}"><img src="{logo(lg)}" style="height:84px"><span class="issue">{buyuk(V['hafta'])}</span></div>
 <div class="rule" style="color:{fg}"></div>
 <div class="kick" style="color:{fg}">HAFTALIK</div>
 <div class="big" style="color:{acc}">{baslik}</div>
@@ -230,7 +234,7 @@ def aciklama(lst, durum):
     Instagram açıklama ve yorum sınırı 2200 (UTF-16); güvenli pay için 2100.
     Açıklamaya sığmayan portföyler ilk yoruma sırayla devam eder."""
     LIM = 2100
-    bas = (f"🏠 HAFTALIK PORTFÖY BÜLTENİ · {durum.upper()}\n{V['hafta']}\n\n"
+    bas = (f"🏠 HAFTALIK PORTFÖY BÜLTENİ · {buyuk(durum)}\n{V['hafta']}\n\n"
            f"{len(lst)} {durum.lower()} portföy, görsel sırasıyla:\n\n")
     son = (f"\n\n📞 {PHONE} · Altın Emlak Gaziosmanpaşa\n"
            "#gaziosmanpaşa #" + ("satılıkdaire" if durum == "Satılık" else "kiralıkdaire") + " #altinemlakgop")
