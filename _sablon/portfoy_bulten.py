@@ -163,7 +163,7 @@ def sayfa(p, i, n, renk):
 KCSS = """
 .bgp{position:absolute;inset:0}
 .mast{position:absolute;left:115px;right:115px;top:48px;display:flex;justify-content:space-between;align-items:center}
-.issue{font-weight:800;font-size:26px;letter-spacing:.16em;padding:12px 20px;border:3px solid currentColor;border-radius:8px}
+.issue{font-weight:800;font-size:26px;letter-spacing:.16em;padding:12px 20px;white-space:nowrap;border:3px solid currentColor;border-radius:8px}
 .rule{position:absolute;left:115px;right:115px;top:178px;height:6px;background:currentColor}
 .kick{position:absolute;right:115px;top:200px;font-weight:800;font-size:34px;letter-spacing:.22em}
 .big{position:absolute;left:108px;top:284px;font-weight:900;font-size:186px;line-height:.82;letter-spacing:-.035em}
