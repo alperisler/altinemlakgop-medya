@@ -268,7 +268,12 @@ def aciklama(lst, durum):
 
 def uret():
     for durum, kod, ad in (("Satılık", "s", "satilik"), ("Kiralık", "k", "kiralik")):
-        lst = [p for p in V["portfoyler"] if p["durum"] == durum][: MAX_SAYFA - 1]
+        # SIRALAMA (kullanıcı isteği, 28 Aralık 2026): önce fiyatı düşenler, sonra piyasanın altındakiler
+        # (altinemlakgop.com "Emsaline göre avantajlı" algoritması: "m² fiyatı benzerlerinden %X düşük" →
+        # portföyde "emsal_alti": X), sonra diğerleri; her grubun içinde en yeni portföy önce.
+        lst = sorted((p for p in V["portfoyler"] if p["durum"] == durum),
+                     key=lambda p: (0 if dusus(p) else 1 if p.get("emsal_alti") else 2,
+                                    -(p.get("emsal_alti") or 0), -int(p["no"])))[: MAX_SAYFA - 1]
         d = OUT / f"Portföy Bülteni {V['bulten_tarihi']}" / ad
         d.mkdir(parents=True, exist_ok=True)
         pages = {f"{ad}_00-kapak": kapak(lst, durum)}
